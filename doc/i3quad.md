@@ -1,0 +1,44 @@
+# i3quad
+- my i3 layout launcher, inspired by budlabs' i3fyra
+
+## The Layout
+
+```
+			┌┈┈┈┈┈┈┈┈┬┈┈┈┈┈┐
+			│  _W4   │ _W1 │▒
+			├┈┈┈┈┈┈┈┈┼┈┈┈┈┈┤▒
+			│  _W3   │ _W2 │▒
+			│        │     │▒
+			└┈┈┈┈┈┈┈┈┴┈┈┈┈┈┘▒
+			  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+```
+
+## Usage
+
+```
+i3quad [--move|-m] <con>
+i3quad [--fullscreen|-f]
+i3quad [--tile|-t]
+i3quad --help|-h
+```
+
+## Options
+
++ `--move|-m <con>`
+	+ Move window to mark `_W<con>`
+
++ `--fullscreen|-f <con>`
+	+ Toggle mark `_W<con>` fullscreen
+
++ `--tile|-t`
+	+ Tile currently focussed window
+
++ `--help|-h`
+	+ Print this help
+
+## In progress
+
++ `--focus-last|-l`
+	+ Focus last focussed window moving launched window to <con>
+
+

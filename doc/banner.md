@@ -1,0 +1,48 @@
+# banner
+- Simple figlet wrapper
+
+## Usage
+
+```
+banner [--centre|-c] <text>
+banner --help|-h
+```
+
+## Usage
+
++ `--centre|-c <text>`
+	+ centre
+
++ `--help|-h`
+	+ print this help
+
+## In progress
+
++ `--slant|-s`
+	+ slant
+
++ `--banner3|-b`
+	+ banner3
+
++ `--larry3d|-i`
+	+ larry3d
+
++ `--letters|-l`
+	+ letters
+
++ `--roman|-r`
+	+ roman
+
++ `--smisome1|-m`
+	+ smisome1
+
++ `--trek|-t`
+	+ trek
+
++ `--speed|-f`
+	+ speed
+
++ `--smkeyboard|-k`
+	+ smkeyboard
+
+

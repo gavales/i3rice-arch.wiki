@@ -1,0 +1,30 @@
+# pbcat
+- script to create lots of polybar ipc modules
+
+## Usage
+
+```
+pbcat [--module|-m] [--foreground|-f] [--background|-b] [--invert|-i] <text>
+pbcat --help|-h
+```
+
+## Options
+
++ Final argument is `<text>` to print to `<module>`
+
++ `--module|-m <module>`
+	+ `<module>` to update
+
++ `--foreground|-f <hex>`
+	+ Foreground colour
+
++ `--background|-b <hex>`
+	+ Background colour
+
++ `--invert|-i`
+	+ Invert foreground and background colours
+
++ `--help|-h`
+	+ Print this help
+
+

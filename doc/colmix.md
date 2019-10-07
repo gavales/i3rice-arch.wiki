@@ -1,0 +1,26 @@
+# colmix
+- Script to mix 2 hex colors
+
+## Usage
+
+```
+colmix [--hex|-x|--rgb|-r] '<ratio1>:<color1> <ratio2>:<color2>'
+colmix --help|-h
+```
+
+## Options
+
++ Final argument has to be `<ratio1>:<color1> <ratio2>:<color2>`
+	+ eg. `50:#000000 50:#ffffff`
+	+ Ratios are percentages, so `<ratio1> + <ratio2> = 100`
+
++ `--hex|-x`
+	+ Print final color in hex
+
++ `--rgb|-r`
+	+ Print final color in rgb
+
++ `--help|-h`
+	+ Print this help
+
+
