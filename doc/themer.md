@@ -1,3 +1,5 @@
+# [themer(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)
+
 # themer
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.

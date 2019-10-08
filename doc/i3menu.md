@@ -1,3 +1,5 @@
+# [i3menu(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)
+
 # i3menu
 - Rofi wrapper script
 

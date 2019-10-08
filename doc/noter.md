@@ -1,3 +1,5 @@
+# [noter(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/noter)
+
 # noter
 - create notes, with different entries, stored in $XDG_DESKTOP_DIR
 

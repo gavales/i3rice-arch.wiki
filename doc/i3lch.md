@@ -1,3 +1,5 @@
+# [i3lch(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3lch)
+
 # i3lch
 - launch a program in i3 but with added perks
 

@@ -1,3 +1,5 @@
+# [i3bg(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3bg)
+
 # i3bg
 - A script to set wallpaper, with other features.
 
