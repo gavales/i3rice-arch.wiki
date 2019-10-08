@@ -1,8 +1,9 @@
 # wikiud
 - generates the script wikis shown in the sidebar
 
-## Options
+## Usage
 
-+ `--help|-h`
-	+ Print this help
-
+```
+wikiud
+wikiud --help|-h
+```

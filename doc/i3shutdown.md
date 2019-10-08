@@ -1,0 +1,26 @@
+# i3shutdown
+- shutdown menu for i3wm
+
+## Usage
+
+```
+i3shutdown l|e|s|h|r|x
+i3shutdown --help|-h
+```
+
+## Options
+
++ Run with no option to produce a rofi menu of options
++ `l`
+	+ lock
++ `e`
+	+ logout
++ `s`
+	+ suspend
++ `h`
+	+ hibernate
++ `r`
+	+ reboot
++ `x`
+	+ shutdown
+
