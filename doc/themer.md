@@ -64,7 +64,7 @@ themer
 
 ### Default theme
 
-```
+```css
 name           default
 guifont        $romanfont
 font           CMUTypewriterText
@@ -81,16 +81,16 @@ gtk-icon       Tela-red-dark
 cursor         Bibata_Dark_Red
 conky_loc1     top_left
 conky_loc2     bottom_right
-acc           `#285577`
-bg0           `#CDCBCD`
-fg0           `#302f30`
-red           `#cc241d`
-ylw           `#904800`
-blu           `#004890`
-grn           `#009048`
-cyn           `#009090`
-gnt           `#900048`
-rng           `#d65d0e`
+acc            #285577
+bg0            #CDCBCD
+fg0            #302f30
+red            #cc241d
+ylw            #904800
+blu            #004890
+grn            #009048
+cyn            #009090
+gnt            #900048
+rng            #d65d0e
 ```
 
 Using themer -n will prompt to create the required
