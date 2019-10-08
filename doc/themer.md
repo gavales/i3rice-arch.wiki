@@ -65,6 +65,7 @@ themer
 ### My Default theme
 
 ```
+$ themer --list defaults
 name           default
 guifont        $romanfont
 font           CMUTypewriterText
@@ -109,6 +110,7 @@ of the variable name in the theme file and you can
 also mix colours.
 
 ```
+$ cat ~/.config/themer/dosnerd
 name      dosnerd
 bg0       #DFBF9F
 acc       #d5715e
@@ -132,7 +134,59 @@ To make a theme template, cd into the desired config
 `<directory>`, duplicate the file(s) you wish to
 template with the "template_" prefix, and replace
 all colors or other things with the variables
-in the current theme.
+in the current theme eg. the `spicetify` theme
+below:
+
+```sh
+$ cat ~/.config/spicetify/Themes/Themer/template_color.ini
+
+[Base]
+main_fg                               = @@acf@@
+secondary_fg                          = @@acc@@
+main_bg                               = @@bg0@@
+sidebar_and_player_bg                 = @@bg0@@
+cover_overlay_and_shadow              = @@fg0@@
+indicator_fg_and_button_bg            = @@grn@@
+pressing_fg                           = @@acf@@
+slider_bg                             = @@bg1@@
+sidebar_indicator_and_hover_button_bg = @@fg1@@
+scrollbar_fg_and_selected_row_bg      = @@bg0@@
+pressing_button_fg                    = @@fg2@@
+pressing_button_bg                    = @@fg1@@
+selected_button                       = @@fg1@@
+miscellaneous_bg                      = @@fg2@@
+miscellaneous_hover_bg                = @@fg3@@
+preserve_1                            = @@bg3@@
+
+$ cat ~/.config/i3/template_vars
+
+# >>>> MAIN
+set $font1 %%romanfont%%
+set $font2 FontAwesome
+set $font3 monaco
+set $fonts %%size%%
+
+font pango:$font1,$font2 $fonts
+
+set $home      /home/gavarch
+set $scr       scr
+set $scrpic    scrpic
+set $scrmus    scrmus
+
+set $term      urxvtc
+set $browser   google-chrome-beta
+set $brightinc light -A 10
+set $brightdec light -U 10
+set $nat       eDP1
+set $vga       VGA1
+set $hdm       HDMI1
+set $kb        gb
+
+set $mediaw    492
+set $mediaw2   492
+set $mediah    299
+set $mediah2   389
+```
 
 The variables are to be referenced with: `%%<variable>%%`.
 Add RGB after colour name to get its RGB value
