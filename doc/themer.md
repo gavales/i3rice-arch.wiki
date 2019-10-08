@@ -62,9 +62,9 @@ themer
 
 ## Making Themes
 
-### Default theme
+### My Default theme
 
-```css
+```
 name           default
 guifont        $romanfont
 font           CMUTypewriterText
@@ -93,21 +93,28 @@ gnt            #900048
 rng            #d65d0e
 ```
 
+### Create New Theme
+
 Using themer -n will prompt to create the required
 fg0 [foreground], bg0 [background] and acc [accent]
 colour variables.
 
 The rest of the variables will be taken from the
 $THEMER_DIR/.default theme, created automatically,
-and the .default theme can be changed as you wish.
+when the theme is generated. The .default theme
+can be changed as you wish.
 
 You can also reference variables using a '$' in front
 of the variable name in the theme file and you can
-also mix colours. XX are required mix ratios,
-and HEX are actual colours, or variables:
+also mix colours.
 
 ```
-<color>    colmix XX:HEX XX:HEX
+name      dosnerd
+bg0       #DFBF9F
+acc       #d5715e
+fg0       #1F1F1F
+blu       $acc
+mix       colmix 33:$bg0 66:$acc
 ```
 
 ## Generating Themes
