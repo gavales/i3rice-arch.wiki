@@ -135,11 +135,10 @@ To make a theme template, cd into the desired config
 template with the "template_" prefix, and replace
 all colors or other things with the variables
 in the current theme eg. the `spicetify` theme
-below:
+and part of my i3config below:
 
-```sh
+```
 $ cat ~/.config/spicetify/Themes/Themer/template_color.ini
-
 [Base]
 main_fg                               = @@acf@@
 secondary_fg                          = @@acc@@
@@ -159,7 +158,6 @@ miscellaneous_hover_bg                = @@fg3@@
 preserve_1                            = @@bg3@@
 
 $ cat ~/.config/i3/template_vars
-
 # >>>> MAIN
 set $font1 %%romanfont%%
 set $font2 FontAwesome
