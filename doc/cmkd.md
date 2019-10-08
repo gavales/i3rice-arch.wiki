@@ -1,4 +1,6 @@
+```
 # cmkd
+```
 - compile markdown files with pandoc by parsing the yaml header
 
 ## Usage
