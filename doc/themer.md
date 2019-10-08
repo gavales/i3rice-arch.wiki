@@ -9,7 +9,7 @@ Inspired by budlabs' mondo-generator from the AUR.
 ```
 themer [--change|-c|--new|-n] <name> [--dark|-D|--auto-dark|-t]
 themer [--getvar|-v] <variable>
-themer [--list|-l] themes|vars|vars-rofi
+themer [--list|-l] themes|vars|vars-rofi|defaults
 themer [--apply-single|-a] <directory>
 themer [--apply-all|-A|--updatelist|-u]
 themer --help|-h
@@ -38,8 +38,9 @@ themer
 + `--new|-n <name>`
 	+ Create theme `<name>`.
 
-+ `--list|-l themes|vars|vars-rofi`
++ `--list|-l themes|vars|vars-rofi|defaults`
 	+ themes = list themes in $THEMER_DIR.
+	+ defaults = list default variables
 	+ vars = list vars of current theme.
 	+ vars-rofi = rofi list of variables in current theme.
 
@@ -60,6 +61,37 @@ themer
 
 
 ## Making Themes
+
+### Default theme
+
+```
+name           default
+guifont        $romanfont
+font           CMUTypewriterText
+sansfont       Lucida Sans
+monofont       CMU Typewriter Text
+romanfont      Luxi Mono
+ltimex         1
+ltimey         90
+size           11
+rxvtsize       12
+rofifsize      12
+gtk            Standard-light
+gtk-icon       Tela-red-dark
+cursor         Bibata_Dark_Red
+conky_loc1     top_left
+conky_loc2     bottom_right
+acc           `#285577`
+bg0           `#CDCBCD`
+fg0           `#302f30`
+red           `#cc241d`
+ylw           `#904800`
+blu           `#004890`
+grn           `#009048`
+cyn           `#009090`
+gnt           `#900048`
+rng           `#d65d0e`
+```
 
 Using themer -n will prompt to create the required
 fg0 [foreground], bg0 [background] and acc [accent]
