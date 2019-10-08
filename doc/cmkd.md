@@ -1,4 +1,4 @@
-# [cmkd(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)
+# [cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)
 
 # cmkd
 - compile markdown files with pandoc by parsing the yaml header

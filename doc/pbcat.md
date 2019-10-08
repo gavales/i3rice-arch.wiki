@@ -1,4 +1,4 @@
-# [pbcat(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)
+# [pbcat](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)
 
 # pbcat
 - script to create lots of polybar ipc modules

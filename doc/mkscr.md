@@ -1,4 +1,4 @@
-# [mkscr(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)
+# [mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)
 
 # mkscr
 - make bash script

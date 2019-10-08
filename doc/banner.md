@@ -1,4 +1,4 @@
-# [banner(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)
+# [banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)
 
 ```
  ██                                                

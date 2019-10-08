@@ -1,4 +1,4 @@
-# [ghb(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/ghb)
+# [ghb](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/ghb)
 
 # ghb
 - a hugo blog wrapper script

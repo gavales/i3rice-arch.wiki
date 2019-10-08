@@ -1,4 +1,4 @@
-# [i3shutdown(https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3shutdown)
+# [i3shutdown](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3shutdown)
 
 # i3shutdown
 - shutdown menu for i3wm
