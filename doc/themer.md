@@ -151,8 +151,9 @@ $ mkdir .themer
 $ cp .Xresources .themer/template_.Xresources
 $ tree $HOME
   /home/user
-  └── .themer
-      └── template_.Xresources
+  ├── .themer
+  │   └── template_.Xresources
+  └── .Xresources
 ```
 
 Replace all colours or other things with the variables of
@@ -267,6 +268,7 @@ $ tree $HOME
   │   ├── dosnerd-dark
   │   │   └── .Xresources
   │   └── template_.Xresources
+  ├── .Xresources
   ├── .themer_pre
   └── .themer_post
 ```
