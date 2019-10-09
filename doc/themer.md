@@ -69,7 +69,7 @@ themer
 
 ### My Default theme
 
-```
+```console
 $ themer --list defaults
 name           default
 guifont        $romanfont
@@ -114,7 +114,7 @@ You can also reference variables using a '$' in front
 of the variable name in the theme file and you can
 also mix colours.
 
-```
+```console
 $ cat ~/.config/themer/dosnerd
   name      dosnerd
   bg0       #DFBF9F
