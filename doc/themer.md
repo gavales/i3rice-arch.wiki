@@ -7,10 +7,10 @@ Inspired by budlabs' mondo-generator from the AUR.
 ## Usage
 
 ```
-themer [--change|-c|--new|-n] <name> [--dark|-D|--auto-dark|-t]
+themer [--dark|-D|--auto-dark|-t] [--change|-c|--new|-n] <name>
 themer [--getvar|-v] <variable>
 themer [--list|-l] themes|vars|vars-rofi|defaults
-themer [--apply-single|-a] <directory>
+themer [--force|-f] [--apply-single|-a] <directory>
 themer [--apply-all|-A|--updatelist|-u]
 themer --help|-h
 themer
@@ -19,7 +19,7 @@ themer
 ## Options
 
 + Run with no options to create defaults in:
-	+ $THEMER_DIR = $HOME/.config/themer.
+	+ $THEMER_DIR = $HOME/.config/themer
 
 + `--change|-c <theme>`
 	+ Change current theme to `<theme>`.
@@ -31,6 +31,11 @@ themer
 
 + `--apply-all|-A`
 	+ Apply current theme to directories listed in $THEMER_DIR/.dirs.
+
++ `--force|-f`
+	+ Use with --apply-(single|all) to force apply a theme, since themes
+	are not automatically generated from 'template_' files to speed up
+	applying the theme
 
 + `--getvar|-v <variable>`
 	+ Get `<variable>` from current theme.
@@ -111,12 +116,12 @@ also mix colours.
 
 ```
 $ cat ~/.config/themer/dosnerd
-name      dosnerd
-bg0       #DFBF9F
-acc       #d5715e
-fg0       #1F1F1F
-blu       $acc
-mix       colmix 33:$bg0 66:$acc
+  name      dosnerd
+  bg0       #DFBF9F
+  acc       #d5715e
+  fg0       #1F1F1F
+  blu       $acc
+  mix       colmix 33:$bg0 66:$acc
 ```
 
 ## Generating Themes
@@ -126,81 +131,145 @@ themer --change <theme>
 ```
 
 to change the current theme and generate all variables,
-including fg0, bg0, and acc variations
+including fg0, bg0, and acc variations.
+
+Add `--dark` or `--auto-dark <am_time>:<pm_time>` to
+convert <theme> to a dark theme (just swaps `fg0` and `bg0`
+and renames the theme to `<name>-dark`),
+or uses light/dark version based on time of day, respectively.
+
+Use `themer --list vars` or `themer --list vars-rofi` to see
+all the variables of the current theme.
 
 ## Making Theme Template
 
-To make a theme template, cd into the desired config
-`<directory>`, duplicate the file(s) you wish to
-template with the "template_" prefix, and replace
-all colors or other things with the variables
-in the current theme eg. the `spicetify` theme
-and part of my i3config below:
+For example, an `.Xresources` theme:
 
-```
-$ cat ~/.config/spicetify/Themes/Themer/template_color.ini
-[Base]
-main_fg                               = @@acf@@
-secondary_fg                          = @@acc@@
-main_bg                               = @@bg0@@
-sidebar_and_player_bg                 = @@bg0@@
-cover_overlay_and_shadow              = @@fg0@@
-indicator_fg_and_button_bg            = @@grn@@
-pressing_fg                           = @@acf@@
-slider_bg                             = @@bg1@@
-sidebar_indicator_and_hover_button_bg = @@fg1@@
-scrollbar_fg_and_selected_row_bg      = @@bg0@@
-pressing_button_fg                    = @@fg2@@
-pressing_button_bg                    = @@fg1@@
-selected_button                       = @@fg1@@
-miscellaneous_bg                      = @@fg2@@
-miscellaneous_hover_bg                = @@fg3@@
-preserve_1                            = @@bg3@@
-
-$ cat ~/.config/i3/template_vars
-# >>>> MAIN
-set $font1 %%romanfont%%
-set $font2 FontAwesome
-set $font3 monaco
-set $fonts %%size%%
-
-font pango:$font1,$font2 $fonts
-
-set $home      /home/gavarch
-set $scr       scr
-set $scrpic    scrpic
-set $scrmus    scrmus
-
-set $term      urxvtc
-set $browser   google-chrome-beta
-set $brightinc light -A 10
-set $brightdec light -U 10
-set $nat       eDP1
-set $vga       VGA1
-set $hdm       HDMI1
-set $kb        gb
-
-set $mediaw    492
-set $mediaw2   492
-set $mediah    299
-set $mediah2   389
+```console
+$ cd $HOME
+$ mkdir .themer
+$ cp .Xresources .themer/template_.Xresources
+$ tree $HOME
+  /home/user
+  └── .themer
+      └── template_.Xresources
 ```
 
-The variables are to be referenced with: `%%<variable>%%`.
-Add RGB after colour name to get its RGB value
-in "R, G, B" form eg. `%%bg0RGB%%`. Use `@@color@@` instead
-of `%%color%%` to get hex color without '#'. Useful for
-`#AARRGGBB` colors.
+Replace all colours or other things with the variables of
+the current theme to get the `.Xresources` template below.
 
-Create _pre-apply and _post-apply bash scripts in
-the `<directory>` to eg. reload i3 etc. before/after
-applying a theme.
+```console
+$ cat ~/.themer/template_.Xresources
+!! vim:ft=xdefaults
+
+#define fontname  %%font%%
+#define fontsize  %%rxvtsize%%
+#define fontsize2 %%rxvtsize%%
+
+!! >> default colours
+
+#define cwhtl #302f30
+#define cwhtd #7a90a2
+#define credd #900000
+#define credl #601718
+#define cgrnd #009048
+#define cgrnl #185f3c
+#define cylwd #904800
+#define cylwl #603b18
+#define cblud #285577
+#define cblul #2c4253
+#define cgntd #900048
+#define cgntl #60173c
+#define ccynd #009090
+#define ccynl #185f60
+#define cblkd #CDCBCD
+#define cblkl #b9b7b9
+
+!! >> themer colours: %%name%%
+
+#define cwhtl %%fg0%%
+#define cwhtd %%acb%%
+#define credd %%red%%
+#define credl %%red%%
+#define cgrnd %%grn%%
+#define cgrnl %%grn%%
+#define cylwd %%ylw%%
+#define cylwl %%ylw%%
+#define cblud %%blu%%
+#define cblul %%blu%%
+#define cgntd %%gnt%%
+#define cgntl %%gnt%%
+#define ccynd %%cyn%%
+#define ccynl %%cyn%%
+#define cblkd %%bg0%%
+#define cblkl %%bg1%%
+
+*background:             cblkd
+*foreground:             cwhtl
+*fading:                 30
+*fadeColor:              black
+*cursorColor:            credd
+*pointerColorBackground: cblkd
+*pointerColorForeground: ccynd
+*border:                 cblkd
+
+*color0:                 cblkd
+*color1:                 credd
+*color2:                 cgrnd
+*color3:                 cylwd
+*color4:                 cblud
+*color5:                 cgntd
+*color6:                 ccynd
+*color7:                 cwhtd
+*color8:                 cblkl
+*color9:                 credl
+*color10:                cgrnl
+*color11:                cylwl
+*color12:                cblul
+*color13:                cgntl
+*color14:                ccynl
+*color15:                cwhtl
+```
+
+The variables from the current theme can be listed using
+`themer --list vars`, and are to be referenced with:
+`%%<variable>%%`.
+
+Add RGB after a colour name to get its RGB value
+in "R, G, B" form eg. `%%bg0RGB%%`.
+
+Use `@@color@@` instead of `%%color%%` to get hex color
+without '#'. Useful for `#AARRGGBB` colours.
+
+Create .themer_pre and .themer_post bash scripts in
+the `<directory>` to eg. reload the .Xresources file etc.
+before/after applying a theme. These scripts have the
+current theme name, eg. `dosnerd`, as their first argument.
+If they are not present, then the file created by applying
+the theme is just copied into the specified `<directory>`.
 
 ```
-themer -a <directory>
+themer -a $HOME
 ```
 
-to apply the theme to each template in `<directory>`.
+to apply the theme to each template in `$HOME/.themer`.
+
+If the theme is dosnerd, this will result in the following
+tree structure in `$HOME`:
+
+```console
+$ cd $HOME
+$ tree $HOME
+  /home/user
+  ├── .themer
+  │   ├── dosnerd
+  │   │   └── .Xresources
+  │   ├── dosnerd-dark
+  │   │   └── .Xresources
+  │   └── template_.Xresources
+  ├── .themer_pre
+  └── .themer_post
+```
 
 ```
 themer --apply-all
