@@ -243,11 +243,24 @@ Use `@@color@@` instead of `%%color%%` to get hex color
 without '#'. Useful for `#AARRGGBB` colours.
 
 Create .themer_pre and .themer_post bash scripts in
-the `<directory>` to eg. reload the .Xresources file etc.
+the `<directory>` to eg. reload the .Xresources file (below) etc.
 before/after applying a theme. These scripts have the
 current theme name, eg. `dosnerd`, as their first argument.
 If they are not present, then the file created by applying
 the theme is just copied into the specified `<directory>`.
+
+```console
+#!/bin/bash
+# requires you to use urxvtd & urxvtc
+# see budlabs "Let's Linux #021: urxvt reload-config"
+# https://www.youtube.com/watch?v=37jo_x6bXBk
+
+XRS=$HOME/.Xresources
+
+cat ".themer/${1}/.Xresources" > $XRS
+xrdb -load $XRS
+kill -1 $(pidof urxvtd)
+```
 
 ```
 themer -a $HOME
