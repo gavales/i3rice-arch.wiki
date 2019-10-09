@@ -69,7 +69,7 @@ themer
 
 ### My Default theme
 
-```console
+```
 $ themer --list defaults
 name           default
 guifont        $romanfont
@@ -114,7 +114,7 @@ You can also reference variables using a '$' in front
 of the variable name in the theme file and you can
 also mix colours.
 
-```console
+```
 $ cat ~/.config/themer/dosnerd
   name      dosnerd
   bg0       #DFBF9F
@@ -145,7 +145,7 @@ all the variables of the current theme.
 
 For example, an `.Xresources` theme:
 
-```console
+```
 $ cd $HOME
 $ mkdir .themer
 $ cp .Xresources .themer/template_.Xresources
@@ -159,7 +159,7 @@ $ tree $HOME
 Replace all colours or other things with the variables of
 the current theme to get the `.Xresources` template below.
 
-```console
+```
 $ cat ~/.themer/template_.Xresources
 !! vim:ft=xdefaults
 
@@ -249,7 +249,7 @@ current theme name, eg. `dosnerd`, as their first argument.
 If they are not present, then the file created by applying
 the theme is just copied into the specified `<directory>`.
 
-```console
+```
 #!/bin/bash
 # requires you to use urxvtd & urxvtc
 # see budlabs "Let's Linux #021: urxvt reload-config"
@@ -271,7 +271,7 @@ to apply the theme to each template in `$HOME/.themer`.
 If the theme is dosnerd, this will result in the following
 tree structure in `$HOME`:
 
-```console
+```
 $ cd $HOME
 $ tree $HOME
   /home/user
