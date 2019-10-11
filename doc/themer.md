@@ -9,11 +9,16 @@ Inspired by budlabs' mondo-generator from the AUR.
 ```
 themer [--dark|-D|--auto-dark|-t] [--change|-c|--new|-n] <name>
 themer [--getvar|-v] <variable>
-themer [--list|-l] themes|vars|vars-rofi|defaults
+themer [--list|-l] themes|vars|varmenu|default|current
 themer [--force|-f] [--apply-single|-a] <directory>
 themer [--apply-all|-A|--updatelist|-u]
 themer --help|-h
 themer
+```
+## Dependencies
+
+```
+rofi xsel
 ```
 
 ## Options
@@ -43,11 +48,13 @@ themer
 + `--new|-n <name>`
 	+ Create theme `<name>`.
 
-+ `--list|-l themes|vars|vars-rofi|defaults`
++ `--list|-l themes|vars|varmenu|default|current`
 	+ themes = list themes in $THEMER_DIR.
-	+ defaults = list default variables
-	+ vars = list vars of current theme.
-	+ vars-rofi = rofi list of variables in current theme.
+	+ default = list default variables
+	+ current = list variables specific to current theme name
+	+ vars = list all variables in the correct syntax
+	+ varmenu = rofi list of all variables. selected
+	item is automatically copied to the clipboard
 
 + `--updatelist|-u`
 	+ Update rofi theme list for -c.
@@ -70,7 +77,7 @@ themer
 ### My Default theme
 
 ```sh
-$ themer --list defaults
+$ themer --list default
 name           default
 guifont        $romanfont
 font           CMUTypewriterText
@@ -127,7 +134,14 @@ $ cat ~/.config/themer/dosnerd
 ## Generating Themes
 
 ```sh
-themer --change <theme>
+$ themer --change dosnerd
+$ themer --list current
+  %%name%%      dosnerd
+  %%bg0%%       #DFBF9F
+  %%acc%%       #d5715e
+  %%fg0%%       #1F1F1F
+  %%blu%%       $acc
+  %%mix%%       colmix 33:$bg0 66:$acc
 ```
 
 to change the current theme and generate all variables,
@@ -143,8 +157,9 @@ all the variables of the current theme.
 
 ## Making Theme Template
 
-### Setup
 For example, an `.Xresources` theme:
+
+### Setup
 
 ```sh
 $ cd $HOME
@@ -161,6 +176,7 @@ $ tree $HOME
 ```
 
 ### Edit the template
+
 Replacing all colours or other things with the variables of
 the current theme in the `template_.Xresources` gives the
 below.
@@ -257,6 +273,7 @@ shebang can be changed. My `.Xresources` .themer_post
 is shown below.
 
 ### `.themer_pre` & `.themer_post`
+
 ```sh
 #!/usr/bin/env bash
 # requires you to use urxvtd & urxvtc
@@ -273,6 +290,7 @@ kill -1 $(pidof urxvtd)
 ## Applying Themes
 
 ### `--apply-single`
+
 ```sh
 themer -a $HOME
 ```
@@ -280,6 +298,7 @@ themer -a $HOME
 to apply the theme to each template in `$HOME/.themer`.
 
 ### `--apply-all`
+
 ```sh
 themer --apply-all
 ```
@@ -288,6 +307,7 @@ to apply theme to all directories listed in
 $THEMER_DIR/.dirs
 
 ### The result
+
 Both of the above options will result in the following
 directory structure for our dosnerd theme `.Xresources`
 example. Both options will also run the `.themer_pre`
