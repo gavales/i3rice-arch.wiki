@@ -1,4 +1,4 @@
-# [pbcat](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)
+_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)
 # pbcat

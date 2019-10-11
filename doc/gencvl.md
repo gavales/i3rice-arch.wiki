@@ -1,4 +1,4 @@
-# [gencvl](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gencvl)
+_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gencvl)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)
 # gencvl

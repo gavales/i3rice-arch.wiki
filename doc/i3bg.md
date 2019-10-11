@@ -1,4 +1,4 @@
-# [i3bg](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)
+_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)
 # i3bg

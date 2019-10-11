@@ -1,4 +1,4 @@
-# [i3quad](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3quad)
+_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3quad)_
 - [The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)
