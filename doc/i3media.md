@@ -1,5 +1,5 @@
 # [i3media](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3media)
-		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)
+- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)
 # i3media
 - control whatever media player is currently active,
 uses `i3wplyr` to decide the hierarchy of which player
