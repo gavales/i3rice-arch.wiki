@@ -1,4 +1,4 @@
-# [i3bg](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3bg)
+# [i3bg](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)
 # i3bg

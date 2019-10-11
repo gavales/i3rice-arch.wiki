@@ -1,4 +1,4 @@
-# [i3shutdown](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3shutdown)
+# [i3shutdown](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)
 # i3shutdown

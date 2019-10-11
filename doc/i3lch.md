@@ -1,4 +1,4 @@
-# [i3lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3lch)
+# [i3lch](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)
 		- [still-in-progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)

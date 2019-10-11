@@ -1,4 +1,4 @@
-# [themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)
+# [themer](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)
 		- [dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)

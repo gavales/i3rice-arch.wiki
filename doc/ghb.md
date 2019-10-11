@@ -1,4 +1,4 @@
-# [ghb](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/ghb)
+# [ghb](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/ghb)
 		- [dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)

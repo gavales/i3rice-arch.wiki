@@ -1,4 +1,4 @@
-# [pbcat](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)
+# [pbcat](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)
 # pbcat

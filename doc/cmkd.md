@@ -1,4 +1,4 @@
-# [cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)
+# [cmkd](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)
 		- [example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)
 # cmkd

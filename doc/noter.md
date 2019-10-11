@@ -1,4 +1,4 @@
-# [noter](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/noter)
+# [noter](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/noter)
 		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#usage)
 		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)
 # noter
