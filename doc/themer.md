@@ -69,7 +69,7 @@ themer
 
 ### My Default theme
 
-```
+```sh
 $ themer --list defaults
 name           default
 guifont        $romanfont
@@ -114,7 +114,7 @@ You can also reference variables using a '$' in front
 of the variable name in the theme file and you can
 also mix colours.
 
-```
+```sh
 $ cat ~/.config/themer/dosnerd
   name      dosnerd
   bg0       #DFBF9F
@@ -126,7 +126,7 @@ $ cat ~/.config/themer/dosnerd
 
 ## Generating Themes
 
-```
+```sh
 themer --change <theme>
 ```
 
@@ -146,7 +146,7 @@ all the variables of the current theme.
 ### Setup
 For example, an `.Xresources` theme:
 
-```
+```sh
 $ cd $HOME
 $ themer --init
 $ cp .Xresources .themer/template_.Xresources
@@ -165,7 +165,7 @@ Replacing all colours or other things with the variables of
 the current theme in the `template_.Xresources` gives the
 below.
 
-```
+```sh
 $ cat ~/.themer/template_.Xresources
 !! vim:ft=xdefaults
 
@@ -257,7 +257,7 @@ shebang can be changed. My `.Xresources` .themer_post
 is shown below.
 
 ### `.themer_pre` & `.themer_post`
-```
+```sh
 #!/usr/bin/env bash
 # requires you to use urxvtd & urxvtc
 # see budlabs "Let's Linux #021: urxvt reload-config"
@@ -273,14 +273,14 @@ kill -1 $(pidof urxvtd)
 ## Applying Themes
 
 ### `--apply-single`
-```
+```sh
 themer -a $HOME
 ```
 
 to apply the theme to each template in `$HOME/.themer`.
 
 ### `--apply-all`
-```
+```sh
 themer --apply-all
 ```
 
@@ -293,7 +293,7 @@ directory structure for our dosnerd theme `.Xresources`
 example. Both options will also run the `.themer_pre`
 & `.themer_post` scripts too.
 
-```
+```sh
 $ cd $HOME
 $ tree $HOME
   /home/user
