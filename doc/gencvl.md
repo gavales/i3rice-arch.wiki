@@ -2,27 +2,8 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gencvl)_
 |     | Table of Contents |
 |:---:|:--- |
-
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)|
-Usage
-
-```
-gencvl <name>
-gencvl --help|-h
-```
-
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
-Options
-
-+ `<name>`
-	+ `<name>` of coverletter
-
-+ `--help|-h`
-	+ Print this help
-
-
-# gencvl
-- job application cover letter generator using latex
 
 ## Usage
 

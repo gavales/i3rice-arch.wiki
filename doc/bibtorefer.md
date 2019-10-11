@@ -3,4 +3,3 @@
 |     | Table of Contents |
 |:---:|:--- |
 Usage: bibtorefer <bib_file>.bib
-Usage: bibtorefer <bib_file>.bib

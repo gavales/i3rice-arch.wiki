@@ -2,43 +2,8 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 |     | Table of Contents |
 |:---:|:--- |
-
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)|
-Usage
-
-```
-cmkd <file>.md
-```
-
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
-Example
-
-```markdown
----
-title: __Title__
-subtitle: _Subtitle_
-author: Author
-theme: CambridgeUS
-#output pdf html word beamer  <<< specify output(s)
-#css    style.css             <<< specify css for html output
-#engine xelatex               <<< specify engine for normal pdf
-#bib    bibliography.bib      <<< bibliography
-#yaml   settings.yaml         <<< yaml file to source for additional settings
-#docx   reference.docx        <<< word document template to use
----
-
-
-+ bullet
-	+ bullet
-		+ bullet
-+ bullet
-+ bullet
-
-```
-
-
-# cmkd
-- compile markdown files with pandoc by parsing the yaml header
 
 ## Usage
 
@@ -62,7 +27,6 @@ theme: CambridgeUS
 #docx   reference.docx        <<< word document template to use
 ---
 
-# A markdown file
 
 + bullet
 	+ bullet
