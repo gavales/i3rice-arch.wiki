@@ -1,6 +1,6 @@
 # [i3shutdown](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)
-- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)
-- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)
+- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)
+- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)
 # i3shutdown
 - shutdown menu for i3wm
 

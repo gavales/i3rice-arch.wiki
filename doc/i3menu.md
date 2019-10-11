@@ -1,6 +1,6 @@
 # [i3menu](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)
-- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)
-- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)
+- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)
+- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)
 # i3menu
 - Rofi wrapper script
 

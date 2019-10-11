@@ -1,6 +1,6 @@
 # [cmkd](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)
-- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)
-- [example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)
+- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)
+- [Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)
 # cmkd
 - compile markdown files with pandoc by parsing the yaml header
 
