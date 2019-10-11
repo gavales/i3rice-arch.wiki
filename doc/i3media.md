@@ -2,7 +2,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3media)_
 |     | Table of Contents |
 |:--- |:--- |
-- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)
+|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)|
 # i3media
 - control whatever media player is currently active,
 uses `i3wplyr` to decide the hierarchy of which player

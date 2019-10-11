@@ -2,8 +2,8 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 |     | Table of Contents |
 |:--- |:--- |
-- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)
-- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)
+|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)|
+|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)|
 # pbcat
 - script to create lots of polybar ipc modules
 

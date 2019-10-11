@@ -2,8 +2,8 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
 |     | Table of Contents |
 |:--- |:--- |
-- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)
-- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)
+|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)|
+|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)|
 # i3bg
 - A script to set wallpaper, with other features.
 

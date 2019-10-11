@@ -2,7 +2,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/multimon)_
 |     | Table of Contents |
 |:--- |:--- |
-- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#usage)
+|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#usage)|
 # multimon
 - monitor control for i3
 
