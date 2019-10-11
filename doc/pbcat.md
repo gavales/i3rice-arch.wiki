@@ -1,5 +1,7 @@
 ### _[ master/scr/pbcat](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
+|     | Table of Contents |
+|:--- |:--- |
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)
 # pbcat

@@ -1,5 +1,7 @@
 ### _[ master/scr/noter](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/noter)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/noter)_
+|     | Table of Contents |
+|:--- |:--- |
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)
 # noter
