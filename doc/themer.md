@@ -143,21 +143,27 @@ all the variables of the current theme.
 
 ## Making Theme Template
 
+### Setup
 For example, an `.Xresources` theme:
 
 ```
 $ cd $HOME
-$ mkdir .themer
+$ themer --init
 $ cp .Xresources .themer/template_.Xresources
+$ mv .Xresources .Xresources_old        # backup!
 $ tree $HOME
   /home/user
   ├── .themer
   │   └── template_.Xresources
-  └── .Xresources
+  ├── .Xresources_old
+  ├── .themer_pre
+  └── .themer_post
 ```
 
-Replace all colours or other things with the variables of
-the current theme to get the `.Xresources` template below.
+### Edit the template
+Replacing all colours or other things with the variables of
+the current theme in the `template_.Xresources` gives the
+below.
 
 ```
 $ cat ~/.themer/template_.Xresources
@@ -242,15 +248,17 @@ in "R, G, B" form eg. `%%bg0RGB%%`.
 Use `@@color@@` instead of `%%color%%` to get hex color
 without '#'. Useful for `#AARRGGBB` colours.
 
-Create .themer_pre and .themer_post bash scripts in
-the `<directory>` to eg. reload the .Xresources file (below) etc.
-before/after applying a theme. These scripts have the
-current theme name, eg. `dosnerd`, as their first argument.
-If they are not present, then the file created by applying
-the theme is just copied into the specified `<directory>`.
+The .themer_pre and .themer_post bash scripts in
+the `<directory>` are used to do things before/after
+applying the theme eg. reload the .Xresources file
+(below) etc.  These scripts have the current theme name,
+eg. `dosnerd`, as their first argument. Obviously, the
+shebang can be changed. My `.Xresources` .themer_post
+is shown below.
 
+### `.themer_pre` & `.themer_post`
 ```
-#!/bin/bash
+#!/usr/bin/env bash
 # requires you to use urxvtd & urxvtc
 # see budlabs "Let's Linux #021: urxvt reload-config"
 # https://www.youtube.com/watch?v=37jo_x6bXBk
@@ -262,14 +270,28 @@ xrdb -load $XRS
 kill -1 $(pidof urxvtd)
 ```
 
+## Applying Themes
+
+### `--apply-single`
 ```
 themer -a $HOME
 ```
 
 to apply the theme to each template in `$HOME/.themer`.
 
-If the theme is dosnerd, this will result in the following
-tree structure in `$HOME`:
+### `--apply-all`
+```
+themer --apply-all
+```
+
+to apply theme to all directories listed in
+$THEMER_DIR/.dirs
+
+### The result
+Both of the above options will result in the following
+directory structure for our dosnerd theme `.Xresources`
+example. Both options will also run the `.themer_pre`
+& `.themer_post` scripts too.
 
 ```
 $ cd $HOME
@@ -281,15 +303,9 @@ $ tree $HOME
   │   ├── dosnerd-dark
   │   │   └── .Xresources
   │   └── template_.Xresources
-  ├── .Xresources
+  ├── .Xresources_old
+  ├── .Xresources               # the new .Xresources!
   ├── .themer_pre
   └── .themer_post
 ```
-
-```
-themer --apply-all
-```
-
-to apply theme to all directories listed in
-$THEMER_DIR/.dirs
 
