@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
+- shutdown menu for i3wm
 
 ## Usage
 

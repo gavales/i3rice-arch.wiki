@@ -3,6 +3,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light#usage)|
+- control backlight for i3
 
 ## Usage
 

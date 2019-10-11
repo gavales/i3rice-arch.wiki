@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
+- create notes, with different entries, stored in $XDG_DESKTOP_DIR
 
 ## Usage
 

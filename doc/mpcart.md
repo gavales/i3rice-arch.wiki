@@ -3,6 +3,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart#usage)|
+- get album art of currently playing song in mpd
 
 ## Usage
 

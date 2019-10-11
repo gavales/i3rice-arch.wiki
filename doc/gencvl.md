@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
+- job application cover letter generator using latex
 
 ## Usage
 

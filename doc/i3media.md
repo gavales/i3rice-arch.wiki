@@ -3,6 +3,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)|
+- control whatever media player is currently active,
 uses `i3wplyr` to decide the hierarchy of which player
 to control
 

@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)|
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
+- compile markdown files with pandoc by parsing the yaml header
 
 ## Usage
 

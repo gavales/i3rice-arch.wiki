@@ -5,6 +5,7 @@
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
 |  3  |[Still in progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)|
+- launch a program in i3 but with added perks
 
 ## Usage
 

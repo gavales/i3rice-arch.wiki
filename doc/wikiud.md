@@ -3,6 +3,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud#usage)|
+- generates the script wikis shown in the sidebar
 
 ## Usage
 

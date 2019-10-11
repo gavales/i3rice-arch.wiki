@@ -6,6 +6,7 @@
 |  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
 |  4  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)|
+- my i3 layout launcher, inspired by budlabs' i3fyra
 
 ## The Layout
 

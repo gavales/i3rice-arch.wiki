@@ -5,6 +5,7 @@
 |  1  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)|
 |  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#usage)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
+- a hugo blog wrapper script
 
 ## Dependencies
 

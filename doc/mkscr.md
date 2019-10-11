@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
+- make bash script
 
 ## Usage
 

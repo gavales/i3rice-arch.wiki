@@ -2,5 +2,6 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/crff)_
 |     | Table of Contents |
 |:---:|:--- |
+- compile `.ms` groff files into pdf
 
 Usage: crff <file>.ms

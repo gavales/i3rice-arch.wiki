@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+- Script to mix 2 hex colors
 
 ## Usage
 

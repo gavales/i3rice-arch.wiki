@@ -4,6 +4,7 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
+- Rofi wrapper script
 
 ## Usage
 
