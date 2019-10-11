@@ -1,5 +1,5 @@
-_[ master/scr/themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
+### _[ master/scr/themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)
 - [Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)

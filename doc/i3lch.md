@@ -1,5 +1,5 @@
-_[ master/scr/i3lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3lch)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)_
+### _[ master/scr/i3lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3lch)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)
 - [Still in progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)

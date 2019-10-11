@@ -1,5 +1,5 @@
-_[ master/scr/mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
+### _[ master/scr/mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)
 # mkscr

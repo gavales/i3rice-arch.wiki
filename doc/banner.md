@@ -1,5 +1,5 @@
-_[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
+### _[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
 - [In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)

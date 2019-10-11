@@ -1,5 +1,5 @@
-_[ master/scr/i3shutdown](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3shutdown)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)_
+### _[ master/scr/i3shutdown](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3shutdown)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)
 # i3shutdown

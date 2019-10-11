@@ -1,5 +1,5 @@
-_[ master/scr/i3bg](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3bg)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
+### _[ master/scr/i3bg](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3bg)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)
 # i3bg

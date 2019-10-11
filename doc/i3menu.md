@@ -1,5 +1,5 @@
-_[ master/scr/i3menu](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
+### _[ master/scr/i3menu](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)
 # i3menu

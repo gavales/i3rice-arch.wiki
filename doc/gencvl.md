@@ -1,5 +1,5 @@
-_[ master/scr/gencvl](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/gencvl)_
-_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gencvl)_
+### _[ master/scr/gencvl](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/gencvl)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gencvl)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)
 # gencvl
