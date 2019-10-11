@@ -1,4 +1,5 @@
-_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
+_[ master/scr/colmix](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/colmix)_
+_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)
 - [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)
 # colmix

@@ -1,4 +1,5 @@
-_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3media)_
+_[ master/scr/i3media](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3media)_
+_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3media)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)
 # i3media
 - control whatever media player is currently active,

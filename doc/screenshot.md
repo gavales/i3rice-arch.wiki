@@ -1,4 +1,5 @@
-_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/screenshot)_
+_[ master/scr/screenshot](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/screenshot)_
+_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/screenshot)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/screenshot#usage)
 # screenshot
 - take screenshot with `maim`

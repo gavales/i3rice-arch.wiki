@@ -1,4 +1,5 @@
-_[ raw script ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
+_[ master/scr/cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)_
+_[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)
 - [Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)
 # cmkd
