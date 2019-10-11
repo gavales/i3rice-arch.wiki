@@ -1,5 +1,12 @@
 # [themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)
-
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)
+		- [dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)
+		- [scrots](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#scrots)
+		- [making-themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)
+		- [generating-themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)
+		- [making-theme-template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)
+		- [applying-themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)
 # themer
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.

@@ -1,5 +1,8 @@
 # [i3quad](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3quad)
-
+		- [the-layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)
+		- [in-progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)
 # i3quad
 - my i3 layout launcher, inspired by budlabs' i3fyra
 

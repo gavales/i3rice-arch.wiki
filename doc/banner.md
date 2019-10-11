@@ -1,5 +1,7 @@
 # [banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)
-
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
+		- [in-progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)
 ```
  ██                                                
 ▒██                                                

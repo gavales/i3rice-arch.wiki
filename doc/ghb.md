@@ -1,5 +1,7 @@
 # [ghb](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/ghb)
-
+		- [dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#usage)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)
 # ghb
 - a hugo blog wrapper script
 

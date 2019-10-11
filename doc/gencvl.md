@@ -1,5 +1,6 @@
 # [gencvl](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/gencvl)
-
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)
 # gencvl
 - job application cover letter generator using latex
 

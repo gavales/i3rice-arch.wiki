@@ -1,5 +1,6 @@
 # [mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)
-
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)
 # mkscr
 - make bash script
 

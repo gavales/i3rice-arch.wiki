@@ -1,5 +1,6 @@
 # [colmix](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/colmix)
-
+		- [usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)
+		- [options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)
 # colmix
 - Script to mix 2 hex colors
 
