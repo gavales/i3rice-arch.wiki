@@ -1,7 +1,7 @@
 ### _[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 - [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
-- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
+- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)
 - [In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)
 # banner
 - Simple figlet wrapper
@@ -13,7 +13,7 @@ banner [--centre|-c] <text>
 banner --help|-h
 ```
 
-## Usage
+## Options
 
 + `--centre|-c <text>`
 	+ centre

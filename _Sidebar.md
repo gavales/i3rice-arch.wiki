@@ -2,7 +2,7 @@
 - **Scripts**
 	- [banner](https://github.com/StillANixRookie/i3rice-arch/wiki/banner)
 		- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
-		- [Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)
+		- [Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)
 		- [In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)
 	- [bibtorefer](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer)
 	- [cmkd](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd)
