@@ -1,11 +1,11 @@
 ### _[ master/scr/i3quad](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3quad)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3quad)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)|
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
-|     |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)|
+|:---:|:--- |
+|  1  |[The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)|
+|  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)|
+|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
+|  4  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)|
 # i3quad
 - my i3 layout launcher, inspired by budlabs' i3fyra
 

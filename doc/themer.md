@@ -1,15 +1,15 @@
 ### _[ master/scr/themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)|
-|     |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
-|     |[Scrots](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#scrots)|
-|     |[Making Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
-|     |[Generating Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
-|     |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
-|     |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)|
+|  2  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
+|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
+|  4  |[Scrots](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#scrots)|
+|  5  |[Making Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
+|  6  |[Generating Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
+|  7  |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
+|  8  |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
 # themer
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.

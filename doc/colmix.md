@@ -1,9 +1,9 @@
 ### _[ master/scr/colmix](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/colmix)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
+|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
 # colmix
 - Script to mix 2 hex colors
 

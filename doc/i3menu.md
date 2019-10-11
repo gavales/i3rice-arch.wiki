@@ -1,9 +1,9 @@
 ### _[ master/scr/i3menu](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)|
+|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
 # i3menu
 - Rofi wrapper script
 

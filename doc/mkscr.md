@@ -1,9 +1,9 @@
 ### _[ master/scr/mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)|
+|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
 # mkscr
 - make bash script
 

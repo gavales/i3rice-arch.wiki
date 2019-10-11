@@ -1,10 +1,10 @@
 ### _[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)|
-|     |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
-|     |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)|
+|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
+|  3  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
 # banner
 - Simple figlet wrapper
 

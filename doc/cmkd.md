@@ -1,9 +1,9 @@
 ### _[ master/scr/cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 |     | Table of Contents |
-|:--- |:--- |
-|     |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)|
-|     |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
+|:---:|:--- |
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)|
+|  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
 # cmkd
 - compile markdown files with pandoc by parsing the yaml header
 
