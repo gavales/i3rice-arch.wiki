@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>banner</h1>
 </div>
+
 ### _[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 |     | Table of Contents |

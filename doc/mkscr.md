@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>mkscr</h1>
 </div>
+
 ### _[ master/scr/mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |

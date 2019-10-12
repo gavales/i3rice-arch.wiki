@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>cmkd</h1>
 </div>
+
 ### _[ master/scr/cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 |     | Table of Contents |

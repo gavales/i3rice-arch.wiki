@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>i3menu</h1>
 </div>
+
 ### _[ master/scr/i3menu](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
 |     | Table of Contents |

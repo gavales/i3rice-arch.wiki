@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>themer</h1>
 </div>
+
 ### _[ master/scr/themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 |     | Table of Contents |

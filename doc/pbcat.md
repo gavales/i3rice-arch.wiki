@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>pbcat</h1>
 </div>
+
 ### _[ master/scr/pbcat](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 |     | Table of Contents |

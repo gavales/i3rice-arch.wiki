@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>multimon</h1>
 </div>
+
 ### _[ master/scr/multimon](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/multimon)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/multimon)_
 |     | Table of Contents |

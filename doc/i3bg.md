@@ -1,6 +1,7 @@
 <div align="center">
 	<h1>i3bg</h1>
 </div>
+
 ### _[ master/scr/i3bg](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3bg)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
 |     | Table of Contents |
