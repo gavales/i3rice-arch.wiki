@@ -1,5 +1,6 @@
-- [i3config](https://github.com/StillANixRookie/i3rice-arch/wiki/i3config)
-- **Scripts**
+[i3config](https://github.com/StillANixRookie/i3rice-arch/wiki/i3config)
+
+**Scripts**
 	- [banner](https://github.com/StillANixRookie/i3rice-arch/wiki/banner)
 	- [bibtorefer](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer)
 	- [cmkd](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd)
