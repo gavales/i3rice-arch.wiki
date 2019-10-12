@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)|
+<div align="center">
+	<h1>i3shutdown</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
+<div align="center">
+	<h1>i3shutdown</h1>
+</div>
 - shutdown menu for i3wm
 
 ## Usage

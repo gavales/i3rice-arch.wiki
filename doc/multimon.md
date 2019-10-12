@@ -3,6 +3,9 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#usage)|
+<div align="center">
+	<h1>multimon</h1>
+</div>
 - monitor control for i3
 
 ## Usage

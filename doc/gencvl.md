@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#usage)|
+<div align="center">
+	<h1>gencvl</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
+<div align="center">
+	<h1>gencvl</h1>
+</div>
 - job application cover letter generator using latex
 
 ## Usage

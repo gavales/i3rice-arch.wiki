@@ -3,6 +3,9 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light#usage)|
+<div align="center">
+	<h1>i3light</h1>
+</div>
 - control backlight for i3
 
 ## Usage

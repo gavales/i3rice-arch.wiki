@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#usage)|
+<div align="center">
+	<h1>cmkd</h1>
+</div>
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
+<div align="center">
+	<h1>cmkd</h1>
+</div>
 - compile markdown files with pandoc by parsing the yaml header
 
 ## Usage

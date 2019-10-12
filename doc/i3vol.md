@@ -3,6 +3,9 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3vol#usage)|
+<div align="center">
+	<h1>i3vol</h1>
+</div>
 - control volume for i3
 
 ## Usage

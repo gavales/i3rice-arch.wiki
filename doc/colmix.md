@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
+<div align="center">
+	<h1>colmix</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+<div align="center">
+	<h1>colmix</h1>
+</div>
 - Script to mix 2 hex colors
 
 ## Usage

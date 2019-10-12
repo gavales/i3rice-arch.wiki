@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)|
+<div align="center">
+	<h1>i3bg</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)|
+<div align="center">
+	<h1>i3bg</h1>
+</div>
 - A script to set wallpaper, with other features.
 
 ## Usage

@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)|
+<div align="center">
+	<h1>mkscr</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
+<div align="center">
+	<h1>mkscr</h1>
+</div>
 - make bash script
 
 ## Usage

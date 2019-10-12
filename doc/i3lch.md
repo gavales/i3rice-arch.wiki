@@ -3,8 +3,17 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#usage)|
+<div align="center">
+	<h1>i3lch</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
+<div align="center">
+	<h1>i3lch</h1>
+</div>
 |  3  |[Still in progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)|
+<div align="center">
+	<h1>i3lch</h1>
+</div>
 - launch a program in i3 but with added perks
 
 ## Usage

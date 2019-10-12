@@ -3,8 +3,17 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)|
+<div align="center">
+	<h1>ghb</h1>
+</div>
 |  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#usage)|
+<div align="center">
+	<h1>ghb</h1>
+</div>
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
+<div align="center">
+	<h1>ghb</h1>
+</div>
 - a hugo blog wrapper script
 
 ## Dependencies

@@ -3,9 +3,21 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)|
+<div align="center">
+	<h1>i3quad</h1>
+</div>
 |  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)|
+<div align="center">
+	<h1>i3quad</h1>
+</div>
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
+<div align="center">
+	<h1>i3quad</h1>
+</div>
 |  4  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)|
+<div align="center">
+	<h1>i3quad</h1>
+</div>
 - my i3 layout launcher, inspired by budlabs' i3fyra
 
 ## The Layout

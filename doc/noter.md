@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#usage)|
+<div align="center">
+	<h1>noter</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
+<div align="center">
+	<h1>noter</h1>
+</div>
 - create notes, with different entries, stored in $XDG_DESKTOP_DIR
 
 ## Usage

@@ -3,8 +3,17 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#usage)|
+<div align="center">
+	<h1>banner</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
+<div align="center">
+	<h1>banner</h1>
+</div>
 |  3  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
+<div align="center">
+	<h1>banner</h1>
+</div>
 - Simple figlet wrapper
 
 ## Usage

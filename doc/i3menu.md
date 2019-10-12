@@ -3,7 +3,13 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#usage)|
+<div align="center">
+	<h1>i3menu</h1>
+</div>
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
+<div align="center">
+	<h1>i3menu</h1>
+</div>
 - Rofi wrapper script
 
 ## Usage

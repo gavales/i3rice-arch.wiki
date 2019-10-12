@@ -3,6 +3,9 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/screenshot#usage)|
+<div align="center">
+	<h1>screenshot</h1>
+</div>
 - take screenshot with `maim`
 
 ## Usage

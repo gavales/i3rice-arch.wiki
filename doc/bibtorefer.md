@@ -2,4 +2,11 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/bibtorefer)_
 |     | Table of Contents |
 |:---:|:--- |
-Usage: bibtorefer <bib_file>.bib
+|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer#usage)|
+<div align="center">
+	<h1>bibtorefer</h1>
+</div>
+## Usage
+```
+bibtorefer <bib_file>.bib
+```
