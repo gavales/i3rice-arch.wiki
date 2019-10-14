@@ -21,16 +21,14 @@ colmix --help|-h
 ## Example
 
 ```sh
-$ colmix 50:#ffffff 50:#002b36
-  7f959a
-  127, 149, 154
+$ colmix 50:#00ff00 50:#002b36
+  00951b
+  0, 149, 27
 ```
 
-So ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) +
-   ![#002b36](https://placehold.it/15/002b36/000000?text=+) =
-   ![#7f959a](https://placehold.it/15/7f959a/000000?text=+)!
-
-So you get the colour `#7f959a`
+So ![#00ff00](https://placehold.it/15/00ff00/000000?text=+) #00ff00</span> +
+   ![#002b36](https://placehold.it/15/002b36/000000?text=+) #002b36</span> =
+   ![#7f959a](https://placehold.it/15/7f959a/000000?text=+) #00951b</span>!
 
 ## Options
 
