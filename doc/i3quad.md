@@ -27,8 +27,8 @@
 ## Usage
 
 ```
-i3quad [--move|-m] <con>
-i3quad [--fullscreen|-f]
+i3quad [--focus|-f|--move|-m] <con>
+i3quad [--fullscreen|-F]
 i3quad [--tile|-t]
 i3quad --help|-h
 ```
@@ -38,7 +38,10 @@ i3quad --help|-h
 + `--move|-m <con>`
 	+ Move window to mark `_W<con>`
 
-+ `--fullscreen|-f <con>`
++ `--focus|-f <con>`
+	+ Move window to mark `_W<con>`
+
++ `--fullscreen|-F <con>`
 	+ Toggle mark `_W<con>` fullscreen
 
 + `--tile|-t`

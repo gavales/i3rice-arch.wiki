@@ -38,7 +38,7 @@ rofi xsel
 ## Options
 
 + Run with no options to create defaults in:
-	+ $THEMER_DIR = $HOME/.config/themer
+	+ `$THEMER_DIR` = `$HOME/.config/themer`
 
 + `--change|-c <theme>`
 	+ Change current theme to `<theme>`.
@@ -49,10 +49,10 @@ rofi xsel
 	+ Apply current theme to `<directory>`.
 
 + `--apply-all|-A`
-	+ Apply current theme to directories listed in $THEMER_DIR/.dirs.
+	+ Apply current theme to directories listed in `$THEMER_DIR/.dirs`.
 
 + `--force|-f`
-	+ Use with --apply-(single|all) to force apply a theme, since themes
+	+ Use with `--apply-(single|all)` to force apply a theme, since themes
 	are not automatically generated from 'template_' files to speed up
 	applying the theme
 
@@ -63,15 +63,15 @@ rofi xsel
 	+ Create theme `<name>`.
 
 + `--list|-l themes|vars|varmenu|default|current`
-	+ themes = list themes in $THEMER_DIR.
-	+ default = list default variables
-	+ current = list variables specific to current theme name
-	+ vars = list all variables in the correct syntax
-	+ varmenu = rofi list of all variables. selected
-	item is automatically copied to the clipboard
+	+`themes`  = list themes in `$THEMER_DIR`.
+	+`default` = list default variables
+	+`current` = list variables specific to current theme name
+	+`vars`    = list all variables in the correct syntax
+	+`varmenu` = rofi list of all variables. Selected item
+	is automatically copied to the clipboard. 
 
 + `--updatelist|-u`
-	+ Update rofi theme list for -c.
+	+ Update the rofi theme list
 
 + `--dark|-D`
 	+ Dark mode (switches fgo and bg0).
@@ -148,11 +148,11 @@ fg0 [foreground], bg0 [background] and acc [accent]
 colour variables.
 
 The rest of the variables will be taken from the
-$THEMER_DIR/.default theme, created automatically,
-when the theme is generated. The .default theme
+`$THEMER_DIR/_default` theme, created automatically,
+when the theme is generated. The `_default` theme
 can be changed as you wish.
 
-You can also reference variables using a '$' in front
+You can also reference variables using a `$` in front
 of the variable name in the theme file and you can
 also mix colours.
 
@@ -180,15 +180,20 @@ $ themer --list current
 ```
 
 to change the current theme and generate all variables,
-including fg0, bg0, and acc variations.
+including fg0, bg0, and acc variations. These variations
+can be seen below.
+
+Use `themer --list vars` or `themer --list varmenu` to see
+all the variables of the current theme. `rofi` is invoked
+with `-normal-window` flag with the latter option so
+you can have this menu open and copy variables manually:
+
+![varmenu](varmenu.png "themer --list varmenu")
 
 Add `--dark` or `--auto-dark <am_time>:<pm_time>` to
 convert <theme> to a dark theme (just swaps `fg0` and `bg0`
-and renames the theme to `<name>-dark`),
-or uses light/dark version based on time of day, respectively.
-
-Use `themer --list vars` or `themer --list vars-rofi` to see
-all the variables of the current theme.
+and renames the theme to `<name>-dark`), or uses
+light/dark version based on time of day, respectively.
 
 ## Making Theme Template
 
@@ -212,38 +217,12 @@ $ tree $HOME
 
 ### Edit the template
 
-Replacing all colours or other things with the variables of
-the current theme in the `template_.Xresources` gives the
-below.
+Here's my template_.Xresources
 
 ```sh
 $ cat ~/.themer/template_.Xresources
 !! vim:ft=xdefaults
-
-#define fontname  %%font%%
-#define fontsize  %%rxvtsize%%
-#define fontsize2 %%rxvtsize%%
-
-!! >> default colours
-
-#define cwhtl #302f30
-#define cwhtd #7a90a2
-#define credd #900000
-#define credl #601718
-#define cgrnd #009048
-#define cgrnl #185f3c
-#define cylwd #904800
-#define cylwl #603b18
-#define cblud #285577
-#define cblul #2c4253
-#define cgntd #900048
-#define cgntl #60173c
-#define ccynd #009090
-#define ccynl #185f60
-#define cblkd #CDCBCD
-#define cblkl #b9b7b9
-
-!! >> themer colours: %%name%%
+! >>>> themer theme: %%name%%
 
 #define cwhtl %%fg0%%
 #define cwhtd %%acb%%
@@ -261,6 +240,65 @@ $ cat ~/.themer/template_.Xresources
 #define ccynl %%cyn%%
 #define cblkd %%bg0%%
 #define cblkl %%bg1%%
+
+! >>>> default theme: i3
+
+#ifndef cwhtl
+	#define cwhtl #302f30
+#endif
+#ifndef cwhtd
+	#define cwhtd #7a90a2
+#endif
+#ifndef credd
+	#define credd #900000
+#endif
+#ifndef credl
+	#define credl #601718
+ #endif
+#ifndef cgrnd
+	#define cgrnd #009048
+#endif
+#ifndef cgrnl
+	#define cgrnl #185f3c
+#endif
+#ifndef cylwd
+	#define cylwd #904800
+#endif
+#ifndef cylwl
+	#define cylwl #603b18
+#endif
+#ifndef cblud
+	#define cblud #285577
+#endif
+#ifndef cblul
+	#define cblul #2c4253
+#endif
+#ifndef cgntd
+	#define cgntd #900048
+#endif
+#ifndef cgntl
+	#define cgntl #60173c
+#endif
+#ifndef ccynd
+	#define ccynd #009090
+#endif
+#ifndef ccynl
+	#define ccynl #185f60
+#endif
+#ifndef cblkd
+	#define cblkd #CDCBCD
+#endif
+#ifndef cblkl
+	#define cblkl #b9b7b9
+#endif
+
+! >>>> 1vars
+
+#define fontname  %%font%%
+#define fontsize  %%rxvtsize%%
+#define fontsize2 %%rxvtsize%%
+
+! >>>> 2colorvars
 
 *background:             cblkd
 *foreground:             cwhtl
@@ -314,7 +352,7 @@ is shown below.
 
 XRS=$HOME/.Xresources
 
-cat ".themer/${1}/.Xresources" > $XRS
+cat ".themer/${1}/.Xresources" | sed "s/\%\%.*\%\%//g" > $XRS
 xrdb -load $XRS
 kill -1 $(pidof urxvtd)
 ```
@@ -336,7 +374,7 @@ themer --apply-all
 ```
 
 to apply theme to all directories listed in
-$THEMER_DIR/.dirs
+`$THEMER_DIR/.dirs`
 
 ### The result
 
