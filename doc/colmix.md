@@ -7,7 +7,8 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+|  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#example)|
+|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
 - Script to mix 2 hex colors
 
 ## Usage
@@ -16,6 +17,16 @@
 colmix [--hex|-x|--rgb|-r] '<ratio1>:<color1> <ratio2>:<color2>'
 colmix --help|-h
 ```
+
+## Example
+
+```sh
+$ colmix 50:#ffffff 50:#002b36
+  7f959a
+  127, 149, 154
+```
+
+So you get the colour `#7f959a`
 
 ## Options
 
