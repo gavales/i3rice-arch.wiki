@@ -26,6 +26,10 @@ $ colmix 50:#ffffff 50:#002b36
   127, 149, 154
 ```
 
+So <span style="background-color: #ffffff">#ffffff</span> +
+   <span style="background-color: #002b36">#002b36</span> =
+   <span style="background-color: #7f959a">#7f959a</span>.
+
 So you get the colour `#7f959a`
 
 ## Options
