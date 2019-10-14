@@ -87,25 +87,25 @@ rofi xsel
 
 ## Scrots
 
-![gruvbox](themer-gruvbox.png "gruvbox")
+![gruvbox](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-gruvbox.png "gruvbox")
 
-![i3](themer-i3.png "i3")
+![i3](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-i3.png "i3")
 
-![nikes](themer-nikes.png "nikes")
+![nikes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-nikes.png "nikes")
 
-![redrock](themer-redrock.png "redrock")
+![redrock](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-redrock.png "redrock")
 
-![solarized](themer-solarized.png "solarized")
+![solarized](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-solarized.png "solarized")
 
-![Munnar Kerala India](MunnarKeralaIndia.jpg "gruvbox")
+![Munnar Kerala India](https://github.com/StillANixRookie/i3rice-arch/wiki/MunnarKeralaIndia.jpg "gruvbox")
 
-![Penedo do Guicho Lisbon Portugal](PenedodoGuichoLisbonPortugal.jpg "i3")
+![Penedo do Guicho Lisbon Portugal](https://github.com/StillANixRookie/i3rice-arch/wiki/PenedodoGuichoLisbonPortugal.jpg "i3")
 
-![Jericoacoara Brazil](JericoacoaraBrazil.jpg "nikes")
+![Jericoacoara Brazil](https://github.com/StillANixRookie/i3rice-arch/wiki/JericoacoaraBrazil.jpg "nikes")
 
-![Valley of Fire State Park Overton NV](ValleyofFireStateParkOvertonNV.jpg "redrock")
+![Valley of Fire State Park Overton NV](https://github.com/StillANixRookie/i3rice-arch/wiki/ValleyofFireStateParkOvertonNV.jpg "redrock")
 
-![solarized](WW_128000000001428569_EN.jpg "solarized")
+![solarized](https://github.com/StillANixRookie/i3rice-arch/wiki/WW_128000000001428569_EN.jpg "solarized")
 
 ## Making Themes
 
@@ -188,7 +188,7 @@ all the variables of the current theme. `rofi` is invoked
 with `-normal-window` flag with the latter option so
 you can have this menu open and copy variables manually:
 
-![varmenu](varmenu.png "themer --list varmenu")
+![varmenu](https://github.com/StillANixRookie/i3rice-arch/wiki/varmenu.png "themer --list varmenu")
 
 Add `--dark` or `--auto-dark <am_time>:<pm_time>` to
 convert <theme> to a dark theme (just swaps `fg0` and `bg0`
