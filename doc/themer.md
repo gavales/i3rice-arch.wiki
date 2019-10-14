@@ -8,12 +8,13 @@
 |:---:|:--- |
 |  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)|
 |  2  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
-|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
-|  4  |[Scrots](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#scrots)|
+|  3  |[Examples](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
+|  4  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
 |  5  |[Making Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
 |  6  |[Generating Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
 |  7  |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
 |  8  |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
+|  9  |[Walls](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#walls)|
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.
 
@@ -34,6 +35,18 @@ themer
 ```
 rofi xsel
 ```
+
+## Examples
+
+[[/images/themer-gruvbox.png|gruvbox]]
+
+[[/images/themer-i3.png|i3]]
+
+[[/images/themer-nikes.png|nikes]]
+
+[[/images/themer-redrock.png|redrock]]
+
+[[/images/themer-solarized.png|solarized]]
 
 ## Options
 
@@ -84,28 +97,6 @@ rofi xsel
 
 + `--help|-h`
 	+ Display this help.
-
-## Scrots
-
-![gruvbox](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-gruvbox.png "gruvbox")
-
-![i3](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-i3.png "i3")
-
-![nikes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-nikes.png "nikes")
-
-![redrock](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-redrock.png "redrock")
-
-![solarized](https://github.com/StillANixRookie/i3rice-arch/wiki/themer-solarized.png "solarized")
-
-![Munnar Kerala India](https://github.com/StillANixRookie/i3rice-arch/wiki/MunnarKeralaIndia.jpg "gruvbox")
-
-![Penedo do Guicho Lisbon Portugal](https://github.com/StillANixRookie/i3rice-arch/wiki/PenedodoGuichoLisbonPortugal.jpg "i3")
-
-![Jericoacoara Brazil](https://github.com/StillANixRookie/i3rice-arch/wiki/JericoacoaraBrazil.jpg "nikes")
-
-![Valley of Fire State Park Overton NV](https://github.com/StillANixRookie/i3rice-arch/wiki/ValleyofFireStateParkOvertonNV.jpg "redrock")
-
-![solarized](https://github.com/StillANixRookie/i3rice-arch/wiki/WW_128000000001428569_EN.jpg "solarized")
 
 ## Making Themes
 
@@ -398,4 +389,16 @@ $ tree $HOME
   ├── .themer_pre
   └── .themer_post
 ```
+
+## Walls
+
+[[/images/MunnarKeralaIndia.jpg|gruvbox]]
+
+[[/images/PenedodoGuichoLisbonPortugal.jpg|i3]]
+
+[[/images/JericoacoaraBrazil.jpg|nikes]]
+
+[[/images/ValleyofFireStateParkOvertonNV.jpg|redrock]]
+
+[[/images/WW_128000000001428569_EN.jpg|solarized]]
 
