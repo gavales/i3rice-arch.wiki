@@ -170,7 +170,12 @@ $ themer --list current
   %%mix%%       colmix 33:$bg0 66:$acc
 ```
 
-to change the current theme and generate all variables,
+to change the current theme and generate all variables.
+If no theme is specified, you are prompted with the below
+rofi menu:
+
+[[/images/thememenu.png|themer --change]]
+
 including fg0, bg0, and acc variations. These variations
 can be seen below.
 
@@ -213,7 +218,6 @@ Here's my template_.Xresources
 ```sh
 $ cat ~/.themer/template_.Xresources
 !! vim:ft=xdefaults
-! >>>> themer theme: %%name%%
 
 #define cwhtl %%fg0%%
 #define cwhtd %%acb%%
@@ -232,64 +236,11 @@ $ cat ~/.themer/template_.Xresources
 #define cblkd %%bg0%%
 #define cblkl %%bg1%%
 
-! >>>> default theme: i3
-
-#ifndef cwhtl
-	#define cwhtl #302f30
-#endif
-#ifndef cwhtd
-	#define cwhtd #7a90a2
-#endif
-#ifndef credd
-	#define credd #900000
-#endif
-#ifndef credl
-	#define credl #601718
- #endif
-#ifndef cgrnd
-	#define cgrnd #009048
-#endif
-#ifndef cgrnl
-	#define cgrnl #185f3c
-#endif
-#ifndef cylwd
-	#define cylwd #904800
-#endif
-#ifndef cylwl
-	#define cylwl #603b18
-#endif
-#ifndef cblud
-	#define cblud #285577
-#endif
-#ifndef cblul
-	#define cblul #2c4253
-#endif
-#ifndef cgntd
-	#define cgntd #900048
-#endif
-#ifndef cgntl
-	#define cgntl #60173c
-#endif
-#ifndef ccynd
-	#define ccynd #009090
-#endif
-#ifndef ccynl
-	#define ccynl #185f60
-#endif
-#ifndef cblkd
-	#define cblkd #CDCBCD
-#endif
-#ifndef cblkl
-	#define cblkl #b9b7b9
-#endif
-
-! >>>> 1vars
 
 #define fontname  %%font%%
 #define fontsize  %%rxvtsize%%
 #define fontsize2 %%rxvtsize%%
 
-! >>>> 2colorvars
 
 *background:             cblkd
 *foreground:             cwhtl
