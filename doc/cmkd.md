@@ -25,11 +25,11 @@ subtitle: _Subtitle_
 author: Author
 theme: CambridgeUS
 #output pdf html word beamer  <<< specify output(s)
-#css    style.css             <<< specify css for html output
-#engine xelatex               <<< specify engine for normal pdf
-#bib    bibliography.bib      <<< bibliography
-#yaml   settings.yaml         <<< yaml file to source for additional settings
-#docx   reference.docx        <<< word document template to use
+#css    style.css             <<< full path to css for html output
+#engine xelatex               <<< TeX engine for normal pdf
+#bib    bibliography.bib      <<< full path to bibliography
+#yaml   settings.yaml         <<< full path to yaml file for additional settings
+#docx   reference.docx        <<< full path to word document template
 ---
 
 

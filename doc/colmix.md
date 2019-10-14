@@ -26,9 +26,9 @@ $ colmix 50:#00ff00 50:#002b36
   0, 149, 27
 ```
 
-So ![#00ff00](https://placehold.it/15/00ff00/000000?text=+) #00ff00</span> +
-   ![#002b36](https://placehold.it/15/002b36/000000?text=+) #002b36</span> =
-   ![#00951b](https://placehold.it/15/00951b/000000?text=+) #00951b</span>!
+So ![#00ff00](https://placehold.it/15/00ff00/000000?text=+) #00ff00 +
+   ![#002b36](https://placehold.it/15/002b36/000000?text=+) #002b36 =
+   ![#00951b](https://placehold.it/15/00951b/000000?text=+) #00951b!
 
 ## Options
 
