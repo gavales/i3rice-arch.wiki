@@ -26,9 +26,9 @@ $ colmix 50:#ffffff 50:#002b36
   127, 149, 154
 ```
 
-So <span style="background-color: #ffffff">#ffffff</span> +
-   <span style="background-color: #002b36">#002b36</span> =
-   <span style="background-color: #7f959a">#7f959a</span>.
+So ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) +
+   ![#002b36](https://placehold.it/15/002b36/000000?text=+) =
+   ![#7f959a](https://placehold.it/15/7f959a/000000?text=+)!
 
 So you get the colour `#7f959a`
 
