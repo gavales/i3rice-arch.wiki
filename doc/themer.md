@@ -188,7 +188,7 @@ all the variables of the current theme. `rofi` is invoked
 with `-normal-window` flag with the latter option so
 you can have this menu open and copy variables manually:
 
-![varmenu](https://github.com/StillANixRookie/i3rice-arch/wiki/varmenu.png "themer --list varmenu")
+[[/images/varmenu.png|themer --list varmenu]]
 
 Add `--dark` or `--auto-dark <am_time>:<pm_time>` to
 convert <theme> to a dark theme (just swaps `fg0` and `bg0`
