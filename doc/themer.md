@@ -394,7 +394,7 @@ $ tree $HOME
 
 [[/images/MunnarKeralaIndia.jpg|gruvbox]]
 
-[[/images/PenedodoGuichoLisbonPortugal.jpg|i3]]
+[[/images/PenedodoGuinchoLisbonPortugal.jpg|i3]]
 
 [[/images/JericoacoaraBrazil.jpg|nikes]]
 
