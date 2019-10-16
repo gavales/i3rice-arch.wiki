@@ -6,21 +6,21 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/edtr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#options)|
 - vim server wrapper
 
-## Usage
+## Synopsis
 ```
-openvim [--server|-s] <name> <file>
-openvim --help|-h
+edtr [--server|-s <name>] <file>
+edtr [--help|-h]
 ```
 
 ## Options
 
 + `--server|-s <name>`
-	+ Specify server name
-	+ Default is EDITOR
+	+ '-`<name>`' is appended to the default `--servername`
+	+ Default `--servername` is 'edtr'
 
 + `--help|-h`
 	+ Print this help

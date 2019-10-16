@@ -6,7 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#synopsis)|
 |  2  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
 |  3  |[Examples](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
 |  4  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
@@ -18,15 +18,17 @@
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.
 
-## Usage
+## Synopsis
 
 ```
-themer [--dark|-D|--auto-dark|-t] [--change|-c|--new|-n] <name>
-themer [--getvar|-v] <variable>
-themer [--list|-l] themes|vars|varmenu|default|current
-themer [--force|-f] [--apply-single|-a] <directory>
+themer [--dark|-D]
+       [--auto-dark|-t <am_time:pm_time>]
+       [--change|-c|--new|-n <name>]
+themer [--getvar|-v <variable>]
+themer [--list|-l themes|vars|varmenu|default|current]
+themer [--force|-f] --apply-single|-a <directory>
 themer [--apply-all|-A|--updatelist|-u]
-themer --help|-h
+themer [--help|-h]
 themer
 ```
 
