@@ -6,13 +6,13 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3light)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light#synopsis)|
 - control backlight for i3
 
-## Usage
+## Synopsis
 
 ```
 i3light nm|inc|dec
-i3light --help|-h
+i3light [--help|-h]
 ```
 

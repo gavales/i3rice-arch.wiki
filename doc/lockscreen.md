@@ -13,5 +13,6 @@
 
 ```
 lockscreen
+lockscreen [--help|-h]
 ```
 

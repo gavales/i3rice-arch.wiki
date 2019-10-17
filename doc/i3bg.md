@@ -6,19 +6,19 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3bg)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)|
 - A script to set wallpaper, with other features.
 
-## Usage
+## Synopsis
 
 ```
-i3bg [--wallpaper|-w] <path|prev|next|random|name>
+i3bg [--wallpaper|-w <path|prev|next|random|name>]
      [--tint|-t|--blur|-b]
-i3bg [--add|-a] <directory>
+i3bg [--add|-a <directory>]
 i3bg [--list|-l]
-i3bg [--rename|-r|--delete|-d] <name>
-i3bg --help|-h
+i3bg [--rename|-r|--delete|-d <name>]
+i3bg [--help|-h]
 i3bg
 ```
 

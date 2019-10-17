@@ -6,17 +6,17 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
 - make bash script
 
-## Usage
+## Synopsis
 
 ```
-mkscr [--subdirectory|-s] <directory>
-      [--template|-t] <file>
+mkscr [--subdirectory|-s <directory>]
+      [--template|-t <file>]
       [--generate-help|-g]
-mkscr --help|-h
+mkscr [--help|-h]
 ```
 
 ## Options

@@ -6,31 +6,19 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3quad)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)|
-|  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#usage)|
-|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#synopsis)|
+|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#options)|
+|  3  |[The Layout](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#the-layout)|
 |  4  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3quad#in-progress)|
 - my i3 layout launcher, inspired by budlabs' i3fyra
 
-## The Layout
-
-```
-			┌┈┈┈┈┈┈┈┈┬┈┈┈┈┈┐
-			│  _W4   │ _W1 │▒
-			├┈┈┈┈┈┈┈┈┼┈┈┈┈┈┤▒
-			│  _W3   │ _W2 │▒
-			│        │     │▒
-			└┈┈┈┈┈┈┈┈┴┈┈┈┈┈┘▒
-			  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
-```
-
-## Usage
+## Synopsis
 
 ```
 i3quad [--focus|-f|--move|-m] <con>
 i3quad [--fullscreen|-F]
 i3quad [--tile|-t]
-i3quad --help|-h
+i3quad [--help|-h]
 ```
 
 ## Options
@@ -49,6 +37,18 @@ i3quad --help|-h
 
 + `--help|-h`
 	+ Print this help
+
+## The Layout
+
+```
+			┌┈┈┈┈┈┈┈┈┬┈┈┈┈┈┐
+			│  _W4   │ _W1 │▒
+			├┈┈┈┈┈┈┈┈┼┈┈┈┈┈┤▒
+			│  _W3   │ _W2 │▒
+			│        │     │▒
+			└┈┈┈┈┈┈┈┈┴┈┈┈┈┈┘▒
+			  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+```
 
 ## In progress
 

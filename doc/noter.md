@@ -6,18 +6,18 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/noter)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
 - create notes, with different entries, stored in $XDG_DESKTOP_DIR
 
-## Usage
+## Synopsis
 
 ```
-noter [--type|-t] <note_type> [--entry|-e] <entry>
-noter [--list|-l|--delete-type|-D] <note_type>
-noter [--delete|-d] <entry>
-noter --list-types|-L
-noter --help|-h
+noter [--type|-t <note_type>] [--entry|-e <entry>]
+noter [--list|-l|--delete-type|-D <note_type>]
+noter [--delete|-d <entry>]
+noter [--list-types|-L]
+noter [--help|-h]
 noter
 ```
 

@@ -6,13 +6,14 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3vol)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3vol#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3vol#synopsis)|
 - control volume for i3
 
-## Usage
+## Synopsis
 
 ```
 i3vol mute|inc|dec
-i3vol --help|-h
+i3vol [--help|-h]
 ```
+
 

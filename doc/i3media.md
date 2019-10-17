@@ -6,15 +6,15 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3media)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media#synopsis)|
 - control whatever media player is currently active,
 uses `i3wplyr` to decide the hierarchy of which player
 to control
 
-## Usage
+## Synopsis
 ```
 i3media togg|next|prev|stop
-i3media --help|-h
+i3media [--help|-h]
 ```
 
 

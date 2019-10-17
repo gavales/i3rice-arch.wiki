@@ -6,15 +6,15 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
 - shutdown menu for i3wm
 
-## Usage
+## Synopsis
 
 ```
 i3shutdown l|e|s|h|r|x
-i3shutdown --help|-h
+i3shutdown [--help|-h]
 ```
 
 ## Options

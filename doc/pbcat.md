@@ -6,15 +6,18 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)|
 - script to create lots of polybar ipc modules
 
-## Usage
+## Synopsis
 
 ```
-pbcat [--module|-m] [--foreground|-f] [--background|-b] [--invert|-i] <text>
-pbcat --help|-h
+pbcat [--module|-m <module>]
+      [--foreground|-f <hex>]
+      [--background|-b <hex>]
+      [--invert|-i] <text>
+pbcat [--help|-h]
 ```
 
 ## Options

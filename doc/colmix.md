@@ -6,16 +6,16 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#usage)|
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#synopsis)|
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#example)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
 - Script to mix 2 hex colors
 
-## Usage
+## Synopsis
 
 ```
-colmix [--hex|-x|--rgb|-r] '<ratio1>:<color1> <ratio2>:<color2>'
-colmix --help|-h
+colmix [--hex|-x|--rgb|-r] <ratio1>:<color1> <ratio2>:<color2>
+colmix [--help|-h]
 ```
 
 ## Example

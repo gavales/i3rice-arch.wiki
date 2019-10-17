@@ -13,5 +13,5 @@
 
 ```
 wikiud
-wikiud --help|-h
+wikiud [--help|-h]
 ```

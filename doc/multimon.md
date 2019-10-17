@@ -6,13 +6,13 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/multimon)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#usage)|
-- monitor control for i3
+|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#synopsis)|
+- rofi monitor control for i3
 
-## Usage
+## Synopsis
 
 ```
 multimon
-multimon --help|-h
+multimon [--help|-h]
 ```
 

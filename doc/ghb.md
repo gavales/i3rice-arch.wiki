@@ -7,7 +7,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)|
-|  2  |[Usage](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#usage)|
+|  2  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#synopsis)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
 - a hugo blog wrapper script
 
@@ -15,12 +15,12 @@
 
 `hugo`
 
-## Usage
+## Synopsis
 
 ```
-ghb [--post|-p|--delete|-d] <name>
+ghb [--post|-p|--delete|-d <name>]
 ghb [--list|-l]
-ghb --help|-h
+ghb [--help|-h]
 ```
 
 ## Options
