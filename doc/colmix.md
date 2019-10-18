@@ -14,7 +14,7 @@
 ## Synopsis
 
 ```
-colmix [--hex|-x|--rgb|-r] <ratio1>:<color1> <ratio2>:<color2>
+colmix [--hex|-x|--rgb|-r|--verbose|-v] <ratio1>:<color1> <ratio2>:<color2>
 colmix [--help|-h]
 ```
 
@@ -41,6 +41,9 @@ So ![#00ff00](https://placehold.it/15/00ff00/000000?text=+) #00ff00 +
 
 + `--rgb|-r`
 	+ Print final color in rgb
+
++ `--verbose|-v`
+	+ Print input colors aswell, and rgb versions as well
 
 + `--help|-h`
 	+ Print this help
