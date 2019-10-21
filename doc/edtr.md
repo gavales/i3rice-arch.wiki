@@ -21,11 +21,9 @@ edtr --help|-h
 # OPTIONS
 
 `--server|-s <name>`
-
-	+ '-`<name>`' is appended to the default `--servername`
-	+ Default `--servername` is 'edtr'
+'-`<name>`' is appended to the default `--servername`.
+Default `--servername` is 'edtr'.
 
 `--help|-h`
-
-	Print this help
+Print this help
 

@@ -21,11 +21,9 @@ gedtr --help|-h
 # OPTIONS
 
 `--server|-s <name>`
-
-	+ Specify server name
-	+ Default is EDITOR
+Specify server name.
+Default is `GVIM`.
 
 `--help|-h`
-
-	Print this help
+Print this help
 

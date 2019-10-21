@@ -29,49 +29,38 @@ figlet
 # OPTIONS
 
 `--centre|-c <text>`
-
-	centre
+centre
 
 `--help|-h`
-
-	print this help
+print this help
 
 # In progress
 
 `--slant|-s`
-
-	slant
+slant
 
 `--banner3|-b`
-
-	banner3
+banner3
 
 `--larry3d|-i`
-
-	larry3d
+larry3d
 
 `--letters|-l`
-
-	letters
+letters
 
 `--roman|-r`
-
-	roman
+roman
 
 `--smisome1|-m`
-
-	smisome1
+smisome1
 
 `--trek|-t`
-
-	trek
+trek
 
 `--speed|-f`
-
-	speed
+speed
 
 `--smkeyboard|-k`
-
-	smkeyboard
+smkeyboard
 
 
