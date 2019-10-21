@@ -20,6 +20,7 @@
 - [i3shutdown](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown)
 - [i3vol](https://github.com/StillANixRookie/i3rice-arch/wiki/i3vol)
 - [lockscreen](https://github.com/StillANixRookie/i3rice-arch/wiki/lockscreen)
+- [manner](https://github.com/StillANixRookie/i3rice-arch/wiki/manner)
 - [mkscr](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr)
 - [mpcart](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart)
 - [multimon](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon)
