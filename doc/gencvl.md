@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
+# gencvl
 - job application cover letter generator using latex
 
 ## Synopsis

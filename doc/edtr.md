@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#options)|
+# edtr
 - vim server wrapper
 
 ## Synopsis

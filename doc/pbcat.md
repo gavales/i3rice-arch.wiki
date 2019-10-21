@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)|
+# pbcat
 - script to create lots of polybar ipc modules
 
 ## Synopsis

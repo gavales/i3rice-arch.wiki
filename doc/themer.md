@@ -15,6 +15,7 @@
 |  7  |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
 |  8  |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
 |  9  |[Walls](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#walls)|
+# themer
 - A script to change theme of configs using a theme file.
 Inspired by budlabs' mondo-generator from the AUR.
 

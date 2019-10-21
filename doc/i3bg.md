@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg#options)|
+# i3bg
 - A script to set wallpaper, with other features.
 
 ## Synopsis

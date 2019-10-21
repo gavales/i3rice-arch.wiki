@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
+# i3menu
 - Rofi wrapper script
 
 ## Synopsis

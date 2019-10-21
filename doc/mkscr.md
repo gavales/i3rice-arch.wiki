@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
+# mkscr
 - make bash script
 
 ## Synopsis

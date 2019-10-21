@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#synopsis)|
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
+# cmkd
 - compile markdown files with pandoc by parsing the yaml header
 
 ## Synopsis
@@ -33,6 +34,7 @@ theme: CambridgeUS
 #docx   reference.docx        <<< full path to word document template
 ---
 
+# A markdown file
 
 + bullet
 	+ bullet

@@ -7,6 +7,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light#synopsis)|
+# i3light
 - control backlight for i3
 
 ## Synopsis

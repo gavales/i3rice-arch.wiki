@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#options)|
+# gedtr
 - gvim server wrapper
 
 ## Synopsis

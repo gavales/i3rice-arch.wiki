@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
+# i3shutdown
 - shutdown menu for i3wm
 
 ## Synopsis

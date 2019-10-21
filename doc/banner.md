@@ -9,6 +9,7 @@
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
 |  3  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
+# banner
 - Simple figlet wrapper
 
 ## Synopsis

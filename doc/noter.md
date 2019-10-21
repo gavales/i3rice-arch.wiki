@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
+# noter
 - create notes, with different entries, stored in $XDG_DESKTOP_DIR
 
 ## Synopsis

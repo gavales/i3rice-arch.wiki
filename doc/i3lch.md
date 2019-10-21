@@ -9,6 +9,7 @@
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#synopsis)|
 |  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
 |  3  |[Still in progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)|
+# i3lch
 - launch a program in i3 but with added perks
 
 ## Synopsis

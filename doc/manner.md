@@ -7,8 +7,8 @@
 |     | Table of Contents |
 |:---:|:--- |
 
-__manner__ - generates man pages for scripts
 
+# SYNOPSIS
 
 ```
 manner --directory|-d <directory>
@@ -16,6 +16,7 @@ manner --script|-s <script>
 manner [--help|-h]
 ```
 
+# DESCRIPTION
 
 All my bash scripts that have a help function are just
 called with the '--help' flag and the output piped to

@@ -7,6 +7,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/screenshot#synopsis)|
+# screenshot
 - take screenshot with `maim`
 
 ## Synopsis

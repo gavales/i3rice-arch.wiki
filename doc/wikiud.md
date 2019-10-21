@@ -7,6 +7,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud#synopsis)|
+# wikiud
 - generates the script wikis shown in the sidebar
 
 ## Synopsis

@@ -7,6 +7,7 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3vol#synopsis)|
+# i3vol
 - control volume for i3
 
 ## Synopsis

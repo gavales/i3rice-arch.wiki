@@ -9,6 +9,7 @@
 |  1  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)|
 |  2  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#synopsis)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
+# ghb
 - a hugo blog wrapper script
 
 ## Dependencies

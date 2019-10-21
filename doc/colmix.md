@@ -9,6 +9,7 @@
 |  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#synopsis)|
 |  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#example)|
 |  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+# colmix
 - Script to mix 2 hex colors
 
 ## Synopsis
