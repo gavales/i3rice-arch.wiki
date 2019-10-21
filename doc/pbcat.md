@@ -14,16 +14,18 @@
 # SYNOPSIS
 
 ```
-pbcat [--module|-m <module>]
-      [--foreground|-f <hex>]
+pbcat [--foreground|-f <hex>]
       [--background|-b <hex>]
-      [--invert|-i] <text>
+      [--invert|-i]
+      --module|-m <module>
+      <text>
 pbcat --help|-h
 ```
 
 # OPTIONS
 
-Final argument is `<text>` to print to `<module>`
+Final argument is `<text>` to print to `<module>`.
+All modules are stored in `$HOME/.config/pbcat`.
 
 `--module|-m <module>`  
 `<module>` to update

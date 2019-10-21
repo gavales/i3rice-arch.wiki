@@ -9,7 +9,7 @@
 |  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#name)|
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#synopsis)|
 |  3  |[DEPENDENCIES](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
-|  4  |[Examples](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
+|  4  |[EXAMPLES](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
 |  5  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
 |  6  |[MAKING THEMES](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
 |  7  |[GENERATING THEMES](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
@@ -24,11 +24,13 @@ Inspired by budlabs' `mondo-generator` from the AUR.
 ```
 themer [--dark|-D]
        [--auto-dark|-t <am_time:pm_time>]
-       --change|-c|--new|-n <name>
+       --change|-c <name>
+themer --new|-n <name>
 themer --getvar|-v <variable>
 themer --list|-l themes|vars|varmenu|default|current
 themer [--force|-f] --apply-single|-a <directory>
-themer --apply-all|-A|--updatelist|-u
+themer --apply-all|-A
+themer --updatelist|-u
 themer --help|-h
 themer
 ```
@@ -39,7 +41,7 @@ themer
 rofi xsel
 ```
 
-# Examples
+# EXAMPLES
 
 [[/images/themer-gruvbox.png|gruvbox]]
 [[/images/themer-i3.png|i3]]
@@ -49,13 +51,12 @@ rofi xsel
 
 # OPTIONS
 
-Run with no options to create defaults in:  
+Run with no options to create defaults in `THEMER_DIR`  
 `$THEMER_DIR` = `$HOME/.config/themer`
 
 `--change|-c <theme>`  
 Change current theme to `<theme>`.
 If `<theme>` is empty, a rofi list of themes will be displayed.
-Requires my i3menu rofi wrapper.
 
 `--apply-single|-a <directory>`  
 Apply current theme to `<directory>`.
@@ -75,11 +76,11 @@ Get `<variable>` from current theme.
 Create theme `<name>`.
 
 `--list|-l themes|vars|varmenu|default|current`  
-+ `themes`  = list themes in `$THEMER_DIR`
-+ `default` = list default variables
-+ `current` = list variables specific to current theme name
-+ `vars`    = list all variables in the correct syntax
-+ `varmenu` = rofi list of all variables. Selected item
+`themes`  = list themes in `$THEMER_DIR`  
+`default` = list default variables  
+`current` = list variables specific to current theme name  
+`vars`    = list all variables in the correct syntax  
+`varmenu` = rofi list of all variables. Selected item
 is automatically copied to the clipboard
 
 `--updatelist|-u`  

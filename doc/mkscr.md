@@ -8,6 +8,7 @@
 |:---:|:--- |
 |  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#name)|
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
 
 
 # SYNOPSIS
@@ -16,10 +17,13 @@
 mkscr [--subdirectory|-s <directory>]
       [--template|-t <file>]
       [--generate-help|-g]
+      <name>
 mkscr --help|-h
 ```
 
-## Options
+# OPTIONS
+
+Last argument is always the `<name>` of the new script
 
 `--subdirectory|-s <directory>`  
 Create script in subdirectory `<directory>`

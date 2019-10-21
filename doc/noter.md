@@ -10,6 +10,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
 
+stored in $XDG_DESKTOP_DIR, usually $HOME/Desktop
 
 # SYNOPSIS
 
@@ -25,8 +26,8 @@ noter
 # OPTIONS
 
 Run with no options to create defaults:  
-+ NOTE_DIR  = $XDG_DESKTOP_DIR
-+ NOTE_TYPE = OTHER|NOTES|WATCHLIST|TODO
+`NOTE_DIR`  = `$HOME/Desktop`  
+`NOTE_TYPE` = `OTHER|NOTES|WATCHLIST|TODO`  
 
 `--help|-h`  
 Print this help
