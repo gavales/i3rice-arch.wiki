@@ -33,13 +33,12 @@ pandoc
 Change target directory
 
 `--script|-s <script>`  
-Call specified <script> with `--help` flag, and convert
+Call specified `<script>` with `--help` flag, and convert
 the output to a man page with `pandoc -s -t man`.
 
 `--install|-i copy|link`  
 Install all the manpages in `<directory>`man to
-`/usr/share/man/man1` if they do not already exist.
-
+`/usr/share/man/man1` if they do not already exist.  
 Argument to this option determines whether the scripts
 are copied or linked.
 
@@ -52,11 +51,12 @@ All my bash scripts that have a help function are just
 called with the `--help` flag and the output piped to
 `pandoc -s -t man`, and that output redirected to the
 directory `<directory>`man. The default directory is
-`$HOME/scr`, so the resulting manpages will be redirected
-to the appropriate file in `$HOME/scrman`.
+`$HOME/scr`, so the resulting manpages will be
+redirected to the appropriate file in `$HOME/scrman`.
 
 Note that this only works because all my help functions
-are written in markdown.
+are written in markdown. All precode is converted to bold
+text.
 
 The `--script` flag can be used to automatically pipe the
 output of the specified script to a man page.
