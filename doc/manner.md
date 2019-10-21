@@ -6,6 +6,9 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/manner)_
 |     | Table of Contents |
 |:---:|:--- |
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/manner#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/manner#synopsis)|
+|  3  |[DESCRIPTION](https://github.com/StillANixRookie/i3rice-arch/wiki/manner#description)|
 
 
 # SYNOPSIS

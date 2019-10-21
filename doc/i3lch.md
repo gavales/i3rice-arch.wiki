@@ -6,9 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
-|  3  |[Still in progress](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#still-in-progress)|
+|  1  |[i3lch](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#i3lch)|
 # i3lch
 - launch a program in i3 but with added perks
 

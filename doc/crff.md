@@ -6,7 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/crff)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/crff#synopsis)|
+|  1  |[crff](https://github.com/StillANixRookie/i3rice-arch/wiki/crff#crff)|
 # crff
 - compile `.ms` groff files into pdf
 

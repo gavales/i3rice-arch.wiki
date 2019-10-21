@@ -6,7 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/multimon)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#synopsis)|
+|  1  |[multimon](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon#multimon)|
 # multimon
 - rofi monitor control for i3
 

@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/edtr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#options)|
+|  1  |[edtr](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#edtr)|
 # edtr
 - vim server wrapper
 

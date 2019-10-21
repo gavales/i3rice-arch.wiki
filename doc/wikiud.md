@@ -6,7 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/wikiud)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud#synopsis)|
+|  1  |[wikiud](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud#wikiud)|
 # wikiud
 - generates the script wikis shown in the sidebar
 

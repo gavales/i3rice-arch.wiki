@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
+|  1  |[i3menu](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#i3menu)|
 # i3menu
 - Rofi wrapper script
 

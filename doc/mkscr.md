@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
+|  1  |[mkscr](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#mkscr)|
 # mkscr
 - make bash script
 

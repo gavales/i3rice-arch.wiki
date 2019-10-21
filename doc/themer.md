@@ -6,20 +6,20 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#synopsis)|
-|  2  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
-|  3  |[Examples](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
-|  4  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
-|  5  |[Making Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
-|  6  |[Generating Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
-|  7  |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
-|  8  |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
-|  9  |[Walls](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#walls)|
-# themer
-- A script to change theme of configs using a theme file.
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#name)|
+|  2  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#synopsis)|
+|  3  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#dependencies)|
+|  4  |[Examples](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#examples)|
+|  5  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#options)|
+|  6  |[Making Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-themes)|
+|  7  |[Generating Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#generating-themes)|
+|  8  |[Making Theme Template](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#making-theme-template)|
+|  9  |[Applying Themes](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
+|  10  |[Walls](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#walls)|
+
 Inspired by budlabs' mondo-generator from the AUR.
 
-## Synopsis
+# Synopsis
 
 ```
 themer [--dark|-D]
@@ -33,13 +33,13 @@ themer [--help|-h]
 themer
 ```
 
-## Dependencies
+# Dependencies
 
 ```
 rofi xsel
 ```
 
-## Examples
+# Examples
 
 [[/images/themer-gruvbox.png|gruvbox]]
 
@@ -51,34 +51,34 @@ rofi xsel
 
 [[/images/themer-solarized.png|solarized]]
 
-## Options
+# Options
 
-+ Run with no options to create defaults in:
-	+ `$THEMER_DIR` = `$HOME/.config/themer`
+Run with no options to create defaults in:
+	`$THEMER_DIR` = `$HOME/.config/themer`
 
-+ `--change|-c <theme>`
-	+ Change current theme to `<theme>`.
+`--change|-c <theme>`
+	Change current theme to `<theme>`.
 	If `<theme>` is empty, a rofi list of themes will be displayed.
 	Requires my i3menu rofi wrapper.
 
-+ `--apply-single|-a <directory>`
-	+ Apply current theme to `<directory>`.
+`--apply-single|-a <directory>`
+	Apply current theme to `<directory>`.
 
-+ `--apply-all|-A`
-	+ Apply current theme to directories listed in `$THEMER_DIR/.dirs`.
+`--apply-all|-A`
+	Apply current theme to directories listed in `$THEMER_DIR/.dirs`.
 
-+ `--force|-f`
-	+ Use with `--apply-(single|all)` to force apply a theme, since themes
+`--force|-f`
+	Use with `--apply-(single|all)` to force apply a theme, since themes
 	are not automatically generated from 'template_' files to speed up
 	applying the theme
 
-+ `--getvar|-v <variable>`
-	+ Get `<variable>` from current theme.
+`--getvar|-v <variable>`
+	Get `<variable>` from current theme.
 
-+ `--new|-n <name>`
-	+ Create theme `<name>`.
+`--new|-n <name>`
+	Create theme `<name>`.
 
-+ `--list|-l themes|vars|varmenu|default|current`
+`--list|-l themes|vars|varmenu|default|current`
 	+ `themes`  = list themes in `$THEMER_DIR`
 	+ `default` = list default variables
 	+ `current` = list variables specific to current theme name
@@ -86,22 +86,22 @@ rofi xsel
 	+ `varmenu` = rofi list of all variables. Selected item
 	is automatically copied to the clipboard
 
-+ `--updatelist|-u`
-	+ Update the rofi theme list
+`--updatelist|-u`
+	Update the rofi theme list
 
-+ `--dark|-D`
-	+ Dark mode (switches fgo and bg0).
+`--dark|-D`
+	Dark mode (switches fgo and bg0).
 
-+ `--auto-dark|-t <am_time>:<pm_time>`
-	+ Dark/Light mode based on time of day.
+`--auto-dark|-t <am_time>:<pm_time>`
+	Dark/Light mode based on time of day.
 	+ `<am_time>` hr to apply 'light' mode.
 	+ `<pm_time>` hr to apply 'dark' mode.
-	+ Uses 24-hr time format
+	Uses 24-hr time format
 
-+ `--help|-h`
-	+ Display this help.
+`--help|-h`
+	Display this help.
 
-## Making Themes
+# Making Themes
 
 ### My Default theme
 
@@ -160,7 +160,7 @@ $ cat ~/.config/themer/dosnerd
   mix       colmix 33:$bg0 66:$acc
 ```
 
-## Generating Themes
+# Generating Themes
 
 ```sh
 $ themer --change dosnerd
@@ -194,7 +194,7 @@ convert <theme> to a dark theme (just swaps `fg0` and `bg0`
 and renames the theme to `<name>-dark`), or uses
 light/dark version based on time of day, respectively.
 
-## Making Theme Template
+# Making Theme Template
 
 For example, an `.Xresources` theme:
 
@@ -306,7 +306,7 @@ xrdb -load $XRS
 kill -1 $(pidof urxvtd)
 ```
 
-## Applying Themes
+# Applying Themes
 
 ### `--apply-single`
 
@@ -349,7 +349,7 @@ $ tree $HOME
   ┊
 ```
 
-## Walls
+# Walls
 
 [[/images/MunnarKeralaIndia.jpg|gruvbox]]
 

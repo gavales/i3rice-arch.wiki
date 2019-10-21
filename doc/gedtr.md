@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gedtr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#options)|
+|  1  |[gedtr](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#gedtr)|
 # gedtr
 - gvim server wrapper
 

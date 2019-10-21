@@ -6,54 +6,54 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
-|  3  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
-# banner
-- Simple figlet wrapper
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
+|  4  |[In progress](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 banner [--centre|-c] <text>
 banner [--help|-h]
 ```
 
-## Options
+# OPTIONS
 
-+ `--centre|-c <text>`
-	+ centre
+`--centre|-c <text>`
+	centre
 
-+ `--help|-h`
-	+ print this help
+`--help|-h`
+	print this help
 
-## In progress
+# In progress
 
-+ `--slant|-s`
-	+ slant
+`--slant|-s`
+	slant
 
-+ `--banner3|-b`
-	+ banner3
+`--banner3|-b`
+	banner3
 
-+ `--larry3d|-i`
-	+ larry3d
+`--larry3d|-i`
+	larry3d
 
-+ `--letters|-l`
-	+ letters
+`--letters|-l`
+	letters
 
-+ `--roman|-r`
-	+ roman
+`--roman|-r`
+	roman
 
-+ `--smisome1|-m`
-	+ smisome1
+`--smisome1|-m`
+	smisome1
 
-+ `--trek|-t`
-	+ trek
+`--trek|-t`
+	trek
 
-+ `--speed|-f`
-	+ speed
+`--speed|-f`
+	speed
 
-+ `--smkeyboard|-k`
-	+ smkeyboard
+`--smkeyboard|-k`
+	smkeyboard
 
 

@@ -6,9 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#synopsis)|
-|  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#example)|
-|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
+|  1  |[colmix](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#colmix)|
 # colmix
 - Script to mix 2 hex colors
 

@@ -6,9 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/ghb)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Dependencies](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#dependencies)|
-|  2  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#synopsis)|
-|  3  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
+|  1  |[ghb](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#ghb)|
 # ghb
 - a hugo blog wrapper script
 

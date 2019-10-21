@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
+|  1  |[i3shutdown](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#i3shutdown)|
 # i3shutdown
 - shutdown menu for i3wm
 

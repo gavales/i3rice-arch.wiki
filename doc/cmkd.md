@@ -6,8 +6,8 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#synopsis)|
-|  2  |[Example](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
+|  1  |[cmkd](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#cmkd)|
+|  2  |[A markdown file](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#a-markdown-file)|
 # cmkd
 - compile markdown files with pandoc by parsing the yaml header
 

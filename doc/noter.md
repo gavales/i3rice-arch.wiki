@@ -6,8 +6,7 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/noter)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[Synopsis](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#synopsis)|
-|  2  |[Options](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#options)|
+|  1  |[noter](https://github.com/StillANixRookie/i3rice-arch/wiki/noter#noter)|
 # noter
 - create notes, with different entries, stored in $XDG_DESKTOP_DIR
 
