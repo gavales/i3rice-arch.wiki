@@ -6,8 +6,12 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/bibtorefer)_
 |     | Table of Contents |
 |:---:|:--- |
-## Synopsis
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer#synopsis)|
+
+
+# SYNOPSIS
 ```
 bibtorefer <file>.bib
-bibtorefer [--help|-h]
+bibtorefer --help|-h
 ```

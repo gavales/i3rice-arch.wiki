@@ -6,12 +6,13 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/crff)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[crff](https://github.com/StillANixRookie/i3rice-arch/wiki/crff#crff)|
-# crff
-- compile `.ms` groff files into pdf
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/crff#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/crff#synopsis)|
 
-## Synopsis
+
+# SYNOPSIS
+
 ```
 crff <file>.ms
-crff [--help|-h]
+crff --help|-h
 ```

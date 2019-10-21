@@ -6,22 +6,26 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gedtr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[gedtr](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#gedtr)|
-# gedtr
-- gvim server wrapper
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#options)|
 
-## Synopsis
+
+# SYNOPSIS
+
 ```
 gedtr [--server|-s <name>] <file>
-gedtr [--help|-h]
+gedtr --help|-h
 ```
 
-## Options
+# OPTIONS
 
-+ `--server|-s <name>`
+`--server|-s <name>`
+
 	+ Specify server name
 	+ Default is EDITOR
 
-+ `--help|-h`
-	+ Print this help
+`--help|-h`
+
+	Print this help
 
