@@ -37,7 +37,7 @@ Call specified <script> with `--help` flag, and convert
 the output to a man page with `pandoc -s -t man`.
 
 `--install|-i copy|link`  
-Install all the manpages in <directory>man to
+Install all the manpages in `<directory>`man to
 `/usr/share/man/man1` if they do not already exist.
 
 Argument to this option determines whether the scripts
@@ -45,7 +45,6 @@ are copied or linked.
 
 `--help|-h`  
 Print this help
-
 
 # DESCRIPTION
 
