@@ -18,7 +18,7 @@
 ```
 manner [--directory|-d <directory>] [--install|-i copy|link]
 manner --script|-s <script>
-manner [--help|-h]
+manner --help|-h
 ```
 
 # DEPENDENCIES
@@ -29,40 +29,36 @@ pandoc
 
 # OPTIONS
 
-`--directory|-d <directory>`
+`--directory|-d <directory>`  
+Change target directory
 
-	Change target directory
+`--script|-s <script>`  
+Call specified <script> with `--help` flag, and convert
+the output to a man page with `pandoc -s -t man`.
 
-`--script|-s <script>`
+`--install|-i copy|link`  
+Install all the manpages in <directory>man to
+`/usr/share/man/man1` if they do not already exist.
 
-	Call specified <script> with `--help` flag, and convert
-	the output to a man page with `pandoc -s -t man`.
+Argument to this option determines whether the scripts
+are copied or linked.
 
-`--install|-i copy|link`
-
-	Install all the manpages in <directory>man to
-	`/usr/share/man/man1` if they do not already exist.
-
-	Argument to this option determines whether the scripts
-	are copied or linked.
-
-`--help|-h`
-
-	Print this help
+`--help|-h`  
+Print this help
 
 
 # DESCRIPTION
 
-	All my bash scripts that have a help function are just
-	called with the `--help` flag and the output piped to
-	`pandoc -s -t man`, and that output redirected to the
-	directory `<directory>`man. The default directory is
-	`$HOME/scr`, so the resulting manpages will be redirected
-	to the appropriate file in `$HOME/scrman`.
+All my bash scripts that have a help function are just
+called with the `--help` flag and the output piped to
+`pandoc -s -t man`, and that output redirected to the
+directory `<directory>`man. The default directory is
+`$HOME/scr`, so the resulting manpages will be redirected
+to the appropriate file in `$HOME/scrman`.
 
-	Note that this only works because all my help functions
-	are written in markdown.
+Note that this only works because all my help functions
+are written in markdown.
 
-	The `--script` flag can be used to automatically pipe the
-	output of the specified script to a man page.
+The `--script` flag can be used to automatically pipe the
+output of the specified script to a man page.
 

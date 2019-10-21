@@ -6,14 +6,14 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mpcart)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[mpcart](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart#mpcart)|
-# mpcart
-- get album art of currently playing song in mpd
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart#synopsis)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 mpcart
-mpcart [--help|-h]
+mpcart --help|-h
 ```
 

@@ -6,41 +6,43 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[i3lch](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#i3lch)|
-# i3lch
-- launch a program in i3 but with added perks
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
+|  4  |[IN PROGRESS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#in-progress)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 i3lch [--class|-c|--instance|-i|--name|-n <class|instance|name>]
       [--exec|-e <command>]
       [--toggle|-t]
-i3lch [--help|-h]
+i3lch --help|-h
 ```
 
-## Options
+# OPTIONS
 
-+ `--class|-c <class>`
-	+ Focus window with class `<class>`
+`--class|-c <class>`  
+Focus window with class `<class>`
 
-+ `--instance|-i <instance>`
-	+ Focus window with instance `<instance>`
+`--instance|-i <instance>`  
+Focus window with instance `<instance>`
 
-+ `--name|-n <name>`
-	+ Focus window with name `<name>`
+`--name|-n <name>`  
+Focus window with name `<name>`
 
-+ `--exec|-e <command>`
-	+ Command to run if `<class|instance|name>` not found
+`--exec|-e <command>`  
+Command to run if `<class|instance|name>` not found
 
-+ `--help|-h`
-	+ Print this help
+`--help|-h`  
+Print this help
 
-## Still in progress
+# IN PROGRESS
 
-+ `--toggle|-t`
-	+ send to scratchpad if on current workspace.
-	+ bring to current workspace if not on current workspace and hidden.
-	+ bring to current workspace if on current scratchpad.
+`--toggle|-t`  
++ send to scratchpad if on current workspace.
++ bring to current workspace if not on current workspace and hidden.
++ bring to current workspace if on current scratchpad.
 
 

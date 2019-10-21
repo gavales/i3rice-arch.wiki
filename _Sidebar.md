@@ -25,7 +25,6 @@
 - [mpcart](https://github.com/StillANixRookie/i3rice-arch/wiki/mpcart)
 - [multimon](https://github.com/StillANixRookie/i3rice-arch/wiki/multimon)
 - [noter](https://github.com/StillANixRookie/i3rice-arch/wiki/noter)
-- [openterm](https://github.com/StillANixRookie/i3rice-arch/wiki/openterm)
 - [pbcat](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat)
 - [screenshot](https://github.com/StillANixRookie/i3rice-arch/wiki/screenshot)
 - [themer](https://github.com/StillANixRookie/i3rice-arch/wiki/themer)

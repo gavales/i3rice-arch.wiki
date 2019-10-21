@@ -6,14 +6,14 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/lockscreen)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[lockscreen](https://github.com/StillANixRookie/i3rice-arch/wiki/lockscreen#lockscreen)|
-# lockscreen
-- i3lock-color wrapper
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/lockscreen#name)|
+|  2  |[USAGE](https://github.com/StillANixRookie/i3rice-arch/wiki/lockscreen#usage)|
 
-## Usage
+
+# USAGE
 
 ```
 lockscreen
-lockscreen [--help|-h]
+lockscreen --help|-h
 ```
 

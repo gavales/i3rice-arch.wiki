@@ -6,30 +6,30 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[mkscr](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#mkscr)|
-# mkscr
-- make bash script
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 mkscr [--subdirectory|-s <directory>]
       [--template|-t <file>]
       [--generate-help|-g]
-mkscr [--help|-h]
+mkscr --help|-h
 ```
 
 ## Options
 
-+ `--subdirectory|-s <directory>`
-	+ Create script in subdirectory `<directory>`
+`--subdirectory|-s <directory>`  
+Create script in subdirectory `<directory>`
 
-+ `--generate-help|-g`
-	+ Generate help function
+`--generate-help|-g`  
+Generate help function
 
-+ `--template|-t <file>`
-	+ Use `<file>` as template
+`--template|-t <file>`  
+Use `<file>` as template
 
-+ `--help|-h`
-	+ Print this help
+`--help|-h`  
+Print this help
 

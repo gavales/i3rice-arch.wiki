@@ -6,37 +6,38 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[pbcat](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#pbcat)|
-# pbcat
-- script to create lots of polybar ipc modules
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 pbcat [--module|-m <module>]
       [--foreground|-f <hex>]
       [--background|-b <hex>]
       [--invert|-i] <text>
-pbcat [--help|-h]
+pbcat --help|-h
 ```
 
-## Options
+# OPTIONS
 
-+ Final argument is `<text>` to print to `<module>`
+Final argument is `<text>` to print to `<module>`
 
-+ `--module|-m <module>`
-	+ `<module>` to update
+`--module|-m <module>`  
+`<module>` to update
 
-+ `--foreground|-f <hex>`
-	+ Foreground colour
+`--foreground|-f <hex>`  
+Foreground colour
 
-+ `--background|-b <hex>`
-	+ Background colour
+`--background|-b <hex>`  
+Background colour
 
-+ `--invert|-i`
-	+ Invert foreground and background colours
+`--invert|-i`  
+Invert foreground and background colours
 
-+ `--help|-h`
-	+ Print this help
+`--help|-h`  
+Print this help
 
 

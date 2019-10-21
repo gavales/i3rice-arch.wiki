@@ -33,21 +33,20 @@ So ![#00ff00](https://placehold.it/15/00ff00/000000?text=+) #00ff00 +
 
 # OPTIONS
 
-Final argument has to be `<ratio1>:<color1> <ratio2>:<color2>`
-
+Final argument has to be `<ratio1>:<color1> <ratio2>:<color2>`  
 + eg. `50:#000000 50:#ffffff`
 + Ratios are percentages, so `<ratio1> + <ratio2> = 100`
 
-`--hex|-x`
+`--hex|-x`  
 Print final color in hex
 
-`--rgb|-r`
+`--rgb|-r`  
 Print final color in rgb
 
-`--verbose|-v`
+`--verbose|-v`  
 Print input colors and rgb versions as well
 
-`--help|-h`
+`--help|-h`  
 Print this help
 
 

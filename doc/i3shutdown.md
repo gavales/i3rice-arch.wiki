@@ -6,30 +6,38 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3shutdown)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[i3shutdown](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#i3shutdown)|
-# i3shutdown
-- shutdown menu for i3wm
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3shutdown#options)|
 
-## Synopsis
+
+# SYNOPSIS
 
 ```
 i3shutdown l|e|s|h|r|x
-i3shutdown [--help|-h]
+i3shutdown --help|-h
 ```
 
-## Options
+# OPTIONS
 
-+ Run with no option to produce a rofi menu of options
-+ `l`
-	+ lock
-+ `e`
-	+ logout
-+ `s`
-	+ suspend
-+ `h`
-	+ hibernate
-+ `r`
-	+ reboot
-+ `x`
-	+ shutdown
+Run with no option to produce a rofi menu of options
+
+`l`  
+lock
+
+`e`  
+logout
+
+`s`  
+suspend
+
+`h`  
+hibernate
+
+`r`  
+reboot
+
+`x`  
+shutdown
+
 

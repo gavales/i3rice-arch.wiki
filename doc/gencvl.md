@@ -20,10 +20,10 @@ gencvl --help|-h
 
 # OPTIONS
 
-`<name>`
+`<name>`  
 `<name>` of coverletter
 
-`--help|-h`
+`--help|-h`  
 Print this help
 
 

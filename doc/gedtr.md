@@ -20,10 +20,9 @@ gedtr --help|-h
 
 # OPTIONS
 
-`--server|-s <name>`
-Specify server name.
-Default is `GVIM`.
+`--server|-s <name>`  
+Specify server name. Default is `GVIM`.
 
-`--help|-h`
+`--help|-h`  
 Print this help
 

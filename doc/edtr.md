@@ -20,10 +20,10 @@ edtr --help|-h
 
 # OPTIONS
 
-`--server|-s <name>`
+`--server|-s <name>`  
 '-`<name>`' is appended to the default `--servername`.
 Default `--servername` is 'edtr'.
 
-`--help|-h`
+`--help|-h`  
 Print this help
 

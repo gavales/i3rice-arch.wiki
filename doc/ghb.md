@@ -28,16 +28,16 @@ ghb --help|-h
 
 # OPTIONS
 
-`--post|-p <name>`
+`--post|-p <name>`  
 `<name>` of post to create
 
-`--list|-l`
+`--list|-l`  
 list all posts
 
-`--delete|-d <name>`
+`--delete|-d <name>`  
 `<name>` of post to delete
 
-`--help|-h`
+`--help|-h`  
 Print this help
 
 
