@@ -27,7 +27,8 @@ themer [--dark|-D]
        --change|-c <name>
 themer --new|-n <name>
 themer --getvar|-v <variable>
-themer --list|-l themes|vars|varmenu|default|current
+themer --list|-l themes|thememenu|vars|varmenu|default|current
+themer [--force|-f] --init|-i <directory>
 themer [--force|-f] --apply-single|-a <directory>
 themer --apply-all|-A
 themer --updatelist|-u
@@ -77,12 +78,14 @@ Create theme `<name>`.
 
 `--list|-l themes|vars|varmenu|default|current`
 
-+ `themes`  = list themes in `$THEMER_DIR`
-+ `default` = list default variables
-+ `current` = list variables specific to current theme name
-+ `vars`    = list all variables in the correct syntax
-+ `varmenu` = rofi list of all variables. Selected item
-is automatically copied to the clipboard
+|     | Description |
+|:--- |:--- |
+| `themes`    | list themes in `$THEMER_DIR` |
+| `default`   | list default variables (from `$THEMER_DIR/_def`) |
+| `current`   | list variables specific to current theme name (from `$THEMER_DIR/_current`) |
+| `vars`      | list all variables in the correct syntax (from `$THEMER_DIR/.allvars`) |
+| `varmenu`   | rofi list of all variables. Selected item is automatically copied to the clipboard |
+| `thememenu` | rofi list of all themes. Selected theme is output |
 
 `--updatelist|-u`  
 Update the rofi theme list
@@ -316,8 +319,12 @@ to apply the theme to each template in `$HOME/.themer`.
 themer --apply-all
 ```
 
-to apply theme to all directories listed in
-`$THEMER_DIR/.dirs`
+to apply the current theme to all directories in
+`$THEMER_DIR/_dirs`. Running `themer --init <directory>`
+automatically adds `<directory>` to this file, and if
+the `--force` flag is added, 'FORCE `<directory>`' is
+added to `$THEMER_DIR/_dirs`, to force-apply of the
+current theme to a specific `<directory>`.
 
 ## The result
 
