@@ -38,7 +38,7 @@ on filetype (from `file` output) and file extension:
 | `Bourne-Again` | `bash-edtr`  | `bash - edtr`         |
 
 |  Extension    |  servername    |  urxvt instance name  |
-| -------------:|:--------------:|:--------------------- |
+| -------------:|:-------------- |:--------------------- |
 | `Xres*/Xdef*` | `edtr-Xfiles`  | `Xfiles - edtr`       |
 | `*conf*`      | `edtr-configs` | `configs - edtr`      |
 | `*bash*`      | `edtr-bash`    | `bash - edtr`         |
