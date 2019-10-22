@@ -39,7 +39,7 @@ on filetype (from `file` output) and file extension:
 
 |  Extension    |  servername    |  urxvt instance name  |
 | -------------:|:--------------:|:--------------------- |
-| `Xres*|Xdef*` | `edtr-Xfiles`  | `Xfiles - edtr`       |
+| `Xres*/Xdef*` | `edtr-Xfiles`  | `Xfiles - edtr`       |
 | `*conf*`      | `edtr-configs` | `configs - edtr`      |
 | `*bash*`      | `edtr-bash`    | `bash - edtr`         |
 | `sh`          | `edtr-sh`      | `sh - edtr`           |
