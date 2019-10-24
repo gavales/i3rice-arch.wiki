@@ -1,15 +1,15 @@
 <div align="center">
-	<h1>i3lch</h1>
+	<h1>lch</h1>
 </div>
 
-### _[ master/scr/i3lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3lch)_
-### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3lch)_
+### _[ master/scr/lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/lch)_
+### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/lch)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#name)|
-|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#synopsis)|
-|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#options)|
-|  4  |[IN PROGRESS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3lch#in-progress)|
+|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#name)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#synopsis)|
+|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#options)|
+|  4  |[IN PROGRESS](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#in-progress)|
 
 
 # SYNOPSIS
