@@ -3,6 +3,7 @@
 **Scripts**
 - [banner](https://github.com/StillANixRookie/i3rice-arch/wiki/banner)
 - [bibtorefer](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer)
+- [chrap](https://github.com/StillANixRookie/i3rice-arch/wiki/chrap)
 - [cmkd](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd)
 - [colmix](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix)
 - [compiler](https://github.com/StillANixRookie/i3rice-arch/wiki/compiler)
