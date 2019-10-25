@@ -31,6 +31,7 @@ themer --list|-l themes|thememenu|vars|varmenu|default|current
 themer [--force|-f] --init|-i <directory>
 themer [--force|-f] --apply-single|-a <directory>
 themer --apply-all|-A
+themer --clean|-C <directory>
 themer --updatelist|-u
 themer --help|-h
 themer
@@ -70,6 +71,16 @@ Use with `--apply-(single|all)` to force apply a theme,
 since themes are not automatically generated from
 'template_' files to speed up applying the theme
 
+`--dark|-D`  
+Dark mode (switches fgo and bg0).
+
+`--auto-dark|-t <am_time>:<pm_time>`  
+Dark/Light mode based on time of day.  
+Uses 24-hr time format
+
++ `<am_time>` hr to apply 'light' mode.
++ `<pm_time>` hr to apply 'dark' mode.
+
 `--getvar|-v <variable>`  
 Get `<variable>` from current theme.
 
@@ -90,15 +101,10 @@ Create theme `<name>`.
 `--updatelist|-u`  
 Update the rofi theme list
 
-`--dark|-D`  
-Dark mode (switches fgo and bg0).
-
-`--auto-dark|-t <am_time>:<pm_time>`  
-Dark/Light mode based on time of day.  
-Uses 24-hr time format
-
-+ `<am_time>` hr to apply 'light' mode.
-+ `<pm_time>` hr to apply 'dark' mode.
+`--clean|-C <directory>`  
+Remove all the generated theme files in
+`<directory>/.themer/<name>`. If no `<directory>`
+is specified, then all directories in `$THEMER_DIR/_dirs`
 
 `--help|-h`  
 Display this help.
