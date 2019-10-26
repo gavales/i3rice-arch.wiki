@@ -13,7 +13,6 @@
 - [gencvl](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl)
 - [ghb](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb)
 - [gwc](https://github.com/StillANixRookie/i3rice-arch/wiki/gwc)
-- [i3bg](https://github.com/StillANixRookie/i3rice-arch/wiki/i3bg)
 - [i3end](https://github.com/StillANixRookie/i3rice-arch/wiki/i3end)
 - [i3light](https://github.com/StillANixRookie/i3rice-arch/wiki/i3light)
 - [i3media](https://github.com/StillANixRookie/i3rice-arch/wiki/i3media)
