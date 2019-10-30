@@ -14,7 +14,7 @@
 # SYNOPSIS
 
 ```
-gwc [--wallpaper|-w <path|name>]
+gwc [--wallpaper|-w <path|name|random|previous|next>]
     [--next|-n] [--previous|-p] [--random|-r]
     [--tint|-t|--blur|-b]
 gwc --add|-a <directory|path>
@@ -31,7 +31,7 @@ Run with no options to create default directories:
 + `$GWCDIR/(normal|blur|cols)`
 + Default `gwc` database: `GWCDIR` = `$XDG_PICTURES_DIR/gwc`
 
-`--wallpaper|-w <path|name>`  
+`--wallpaper|-w <path|name|random|previous|next>`  
 Wallpaper to set:  
 + `<path>` - path to a picture
 + `<name>` - name of wallpaper stored in `$GWCDIR/normal`
