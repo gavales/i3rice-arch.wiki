@@ -28,5 +28,6 @@
 - [noter](https://github.com/StillANixRookie/i3rice-arch/wiki/noter)
 - [pbcat](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat)
 - [snap](https://github.com/StillANixRookie/i3rice-arch/wiki/snap)
+- [snyp](https://github.com/StillANixRookie/i3rice-arch/wiki/snyp)
 - [themer](https://github.com/StillANixRookie/i3rice-arch/wiki/themer)
 - [wikiud](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud)
