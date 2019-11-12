@@ -6,14 +6,25 @@
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/snap)_
 |     | Table of Contents |
 |:---:|:--- |
-|  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/snap#name)|
-|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/snap#synopsis)|
+The snap command lets you install, configure, refresh and remove snaps.
+Snaps are packages that work across many different Linux distributions,
+enabling secure delivery and operation of the latest apps and utilities.
 
+Usage: snap <command> [<options>...]
 
-# SYNOPSIS
+Commands can be classified as follows:
 
-```
-snap
-snap --help|-h
-```
+         Basics: find, info, install, list, remove
+        ...more: refresh, revert, switch, disable, enable
+        History: changes, tasks, abort, watch
+        Daemons: services, start, stop, restart, logs
+       Commands: alias, aliases, unalias, prefer
+  Configuration: get, set, unset, wait
+        Account: login, logout, whoami
+    Permissions: connections, interface, connect, disconnect
+      Snapshots: saved, save, check-snapshot, restore, forget
+          Other: version, warnings, okay, ack, known, model, create-cohort
+    Development: run, pack, try, download, prepare-image
 
+For more information about a command, run 'snap help <command>'.
+For a short summary of all commands, run 'snap help --all'.
