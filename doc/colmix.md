@@ -49,4 +49,3 @@ Print input colors and rgb versions as well
 `--help|-h`  
 Print this help
 
-

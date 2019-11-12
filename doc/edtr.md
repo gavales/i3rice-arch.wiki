@@ -15,7 +15,7 @@
 # SYNOPSIS
 
 ```
-edtr [--server|-s <name>] <file>
+edtr [--server|-s <name>] [--fontsize|-S <integer>] <file>
 edtr --help|-h
 ```
 

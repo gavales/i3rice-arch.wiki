@@ -7,10 +7,10 @@
 |     | Table of Contents |
 |:---:|:--- |
 |  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/lscr#name)|
-|  2  |[USAGE](https://github.com/StillANixRookie/i3rice-arch/wiki/lscr#usage)|
+|  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/lscr#synopsis)|
 
 
-# USAGE
+# SYNOPSIS
 
 ```
 lscr
