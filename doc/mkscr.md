@@ -14,7 +14,8 @@
 # SYNOPSIS
 
 ```
-mkscr [--subdirectory|-s <directory>]
+mkscr [--targetdirectory|-d <directory>]
+      [--subdirectory|-s <directory>]
       [--template|-t <file>]
       [--generate-help|-g]
       <name>

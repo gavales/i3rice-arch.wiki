@@ -14,7 +14,7 @@
 # SYNOPSIS
 
 ```
-gedtr [--server|-s <name>] <file>
+gedtr [--foreground|-f] [--server|-s <name>] <file>
 gedtr --help|-h
 ```
 
@@ -22,6 +22,9 @@ gedtr --help|-h
 
 `--server|-s <name>`  
 Specify server name. Default is `GVIM`.
+
+`--foreground|-f`  
+Do not detach from shell instance
 
 `--help|-h`  
 Print this help

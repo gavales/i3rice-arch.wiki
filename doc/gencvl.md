@@ -8,14 +8,23 @@
 |:---:|:--- |
 |  1  |[NAME](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#name)|
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#synopsis)|
-|  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
+|  3  |[DEPENDENCIES](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#dependencies)|
+|  4  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/gencvl#options)|
 
+generator using `markdown` and `pandoc`
 
 # SYNOPSIS
 
 ```
 gencvl <name>
 gencvl --help|-h
+```
+
+# DEPENDENCIES
+
+```
+compiler - my compiler script
+gedtr - my gvim wrapper, but you can change it your own editor as long as it doesn't detach from the terminal.
 ```
 
 # OPTIONS
