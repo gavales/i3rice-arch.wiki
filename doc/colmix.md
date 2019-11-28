@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>colmix</h1>
-</div>
-
 ### _[ master/scr/colmix](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/colmix)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/colmix)_
 |     | Table of Contents |
@@ -11,6 +7,7 @@
 |  3  |[EXAMPLE](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#example)|
 |  4  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/colmix#options)|
 
+__colmix__ - Script to mix 2 hex colors
 
 # SYNOPSIS
 

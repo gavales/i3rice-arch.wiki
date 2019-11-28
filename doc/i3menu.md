@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>i3menu</h1>
-</div>
-
 ### _[ master/scr/i3menu](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3menu)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3menu)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3menu#options)|
 
+__i3menu__ - Rofi wrapper script
 
 # SYNOPSIS
 

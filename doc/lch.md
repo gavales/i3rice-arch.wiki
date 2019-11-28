@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>lch</h1>
-</div>
-
 ### _[ master/scr/lch](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/lch)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/lch)_
 |     | Table of Contents |
@@ -11,6 +7,7 @@
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#options)|
 |  4  |[IN PROGRESS](https://github.com/StillANixRookie/i3rice-arch/wiki/lch#in-progress)|
 
+__i3lch__ - launch a program in i3 but with added perks
 
 # SYNOPSIS
 

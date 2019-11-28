@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>goste</h1>
-</div>
-
 ### _[ master/scr/goste](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/goste)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/goste)_
 |     | Table of Contents |
@@ -11,6 +7,7 @@
 |  3  |[DEPENDENCIES](https://github.com/StillANixRookie/i3rice-arch/wiki/goste#dependencies)|
 |  4  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/goste#options)|
 
+__goste__ - create notes, with different types,
 stored in $XDG_DESKTOP_DIR/goste
 
 # SYNOPSIS

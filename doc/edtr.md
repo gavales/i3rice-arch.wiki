@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>edtr</h1>
-</div>
-
 ### _[ master/scr/edtr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/edtr)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/edtr)_
 |     | Table of Contents |
@@ -11,6 +7,7 @@
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#options)|
 |  4  |[MORE](https://github.com/StillANixRookie/i3rice-arch/wiki/edtr#more)|
 
+__edtr__ - vim server wrapper using `rxvt-unicode`
 
 # SYNOPSIS
 

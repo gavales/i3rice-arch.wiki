@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>pbcat</h1>
-</div>
-
 ### _[ master/scr/pbcat](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/pbcat)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/pbcat)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/pbcat#options)|
 
+__pbcat__ - script to create lots of polybar ipc modules
 
 # SYNOPSIS
 

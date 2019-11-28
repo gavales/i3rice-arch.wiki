@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gwc</h1>
-</div>
-
 ### _[ master/scr/gwc](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/gwc)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gwc)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/gwc#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/gwc#options)|
 
+__gwc__ - A script to set wallpaper, with other features.
 
 # SYNOPSIS
 

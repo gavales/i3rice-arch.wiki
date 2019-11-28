@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>mkscr</h1>
-</div>
-
 ### _[ master/scr/mkscr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/mkscr)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/mkscr)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/mkscr#options)|
 
+__mkscr__ - make bash script
 
 # SYNOPSIS
 

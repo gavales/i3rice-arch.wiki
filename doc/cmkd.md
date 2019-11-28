@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>cmkd</h1>
-</div>
-
 ### _[ master/scr/cmkd](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/cmkd)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/cmkd)_
 |     | Table of Contents |
@@ -12,6 +8,7 @@
 |  4  |[EXAMPLE](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#example)|
 |  5  |[A markdown file](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd#a-markdown-file)|
 
+__cmkd__ - compile markdown files with pandoc by parsing the yaml header
 
 # SYNOPSIS
 

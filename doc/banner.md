@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>banner</h1>
-</div>
-
 ### _[ master/scr/banner](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/banner)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/banner)_
 |     | Table of Contents |
@@ -12,6 +8,7 @@
 |  4  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#options)|
 |  5  |[IN PROGRESS](https://github.com/StillANixRookie/i3rice-arch/wiki/banner#in-progress)|
 
+__banner__ - Simple figlet wrapper
 
 # SYNOPSIS
 

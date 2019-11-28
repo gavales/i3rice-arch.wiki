@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>i3end</h1>
-</div>
-
 ### _[ master/scr/i3end](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/i3end)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/i3end)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3end#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/i3end#options)|
 
+__i3end__ - shutdown menu for i3wm
 
 # SYNOPSIS
 

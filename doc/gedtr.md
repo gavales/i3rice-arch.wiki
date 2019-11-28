@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>gedtr</h1>
-</div>
-
 ### _[ master/scr/gedtr](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/gedtr)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/gedtr)_
 |     | Table of Contents |
@@ -10,6 +6,7 @@
 |  2  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#synopsis)|
 |  3  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/gedtr#options)|
 
+__gedtr__ - gvim server wrapper
 
 # SYNOPSIS
 

@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>themer</h1>
-</div>
-
 ### _[ master/scr/themer](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/themer)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/themer)_
 |     | Table of Contents |
@@ -17,6 +13,7 @@
 |  9  |[APPLYING THEMES](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#applying-themes)|
 |  10  |[WALLS](https://github.com/StillANixRookie/i3rice-arch/wiki/themer#walls)|
 
+__themer__ - A script to change theme of configs using a theme file.
 Inspired by budlabs' `mondo-generator` from the AUR.
 
 # SYNOPSIS

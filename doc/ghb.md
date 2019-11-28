@@ -1,7 +1,3 @@
-<div align="center">
-	<h1>ghb</h1>
-</div>
-
 ### _[ master/scr/ghb](https://github.com/StillANixRookie/i3rice-arch/blob/master/scr/ghb)_
 ### _[ raw ](https://raw.githubusercontent.com/StillANixRookie/i3rice-arch/master/scr/ghb)_
 |     | Table of Contents |
@@ -11,6 +7,7 @@
 |  3  |[SYNOPSIS](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#synopsis)|
 |  4  |[OPTIONS](https://github.com/StillANixRookie/i3rice-arch/wiki/ghb#options)|
 
+__ghb__ - a hugo blog wrapper script
 
 # DEPENDENCIES
 

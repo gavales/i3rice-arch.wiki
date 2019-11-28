@@ -33,3 +33,5 @@
 - [snyp](https://github.com/StillANixRookie/i3rice-arch/wiki/snyp)
 - [themer](https://github.com/StillANixRookie/i3rice-arch/wiki/themer)
 - [wikiud](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud)
+- [wrdc](https://github.com/StillANixRookie/i3rice-arch/wiki/wrdc)
+- [xbmer](https://github.com/StillANixRookie/i3rice-arch/wiki/xbmer)
