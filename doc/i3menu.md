@@ -11,13 +11,13 @@ __i3menu__ - Rofi wrapper script
 # SYNOPSIS
 
 ```
-i3menu [--dmenu|-d|--apps|-s]
-       [--window|-W|--titlebar|-t|--fullscreen|-f]
-       [--width|-w|--height|-H|--xoffset|-x|--yoffset|-y <integer>]
-       [--orientation|-o <vertical|horizontal>]
-       [--location|-l|--lines|-L|--monitor|-m <integer>]
+[STDIN |] i3menu [--prompt|-p <text>]
+       [--run|-r|--drun|-d]
        [--color|-c <color>]
-       [--prompt|-p <text>]
+       [--window|-W|--titlebar|-T|--fullscreen|-f|--mouse|-m]
+       [--orientation|-o <vertical|horizontal>]
+       [--width|-w|--height|-H|--xoffset|-x|--yoffset|-y <integer>]
+       [--location|-L|--lines|-l|--padding|-P <integer>]
 i3menu --help|-h
 ```
 
@@ -26,7 +26,32 @@ i3menu --help|-h
 `--prompt|-p <text>`  
 Prompt
 
-`--location|-l <integer>`  
+`--orientation|-o [vertical|horizontal]`  
+Vertical or horizontal (like dmenu)
+
+`--run|-r`  
+`rofi -show run` mode
+
+`--drun|-d`  
+`rofi -show drun` mode
+
+`--titlebar|-T`  
+Spawn on focussed window title-bar  
+Requires `TITLEBAR_HEIGHT` in `~/.config/rofi/.i3menuconfig`
+
+`--mouse|-m`  
+Spawn at mouse location
+
+`--fullscreen|-f`  
+Fullscreen mode (in progress)
+
+`--window|-W`  
+Fill focussed window
+
+`--color|-c <color>`  
+Accent color. The name of one of in the variable files in .config/rofi
+
+`--location|-L <integer>`  
 Rofi location:  
 ```
 1 2 3
@@ -34,7 +59,7 @@ Rofi location:
 7 6 5
 ```
 
-`--lines|-L <integer>`  
+`--lines|-l <integer>`  
 Number of vertical rows
 
 `--xoffset|-x <integer>`  
@@ -43,35 +68,14 @@ Horizontal Offset
 `--yoffset|-y <integer>`  
 Vertical Offset
 
-`--color|-c <color>`  
-Accent color. The name of one of in the variable files in .config/rofi
-
 `--width|-w <integer>`  
 Rofi width
 
 `--height|-H <integer>`  
 Rofi height, integer less than 100
 
-`--orientation|-o [vertical|horizontal]`  
-Vertical or horizontal (like dmenu)
-
-`--window|-W`  
-Fill active window
-
-`--dmenu|-d`  
-Dmenu mode
-
-`--apps|-s`  
-Application menu mode
-
-`--titlebar|-t`  
-Spawn on i3wm title-bar
-
-`--monitor|-m`  
-Spawn at mouse location
-
-`--fullscreen|-f`  
-Fullscreen mode (in progress)
+`--padding|-P <text>`  
+Padding
 
 `--help|-h`  
 Print this help

@@ -19,10 +19,9 @@ gencvl --help|-h
 
 # DEPENDENCIES
 
-```
-compiler - my compiler script
-gedtr - my gvim wrapper, but you can change it your own editor as long as it doesn't detach from the terminal.
-```
++ `compiler` - my compiler script
++ `gedtr` - my gvim wrapper, but you can change it to your
+own editor as long as it doesn't detach from the terminal.
 
 # OPTIONS
 
