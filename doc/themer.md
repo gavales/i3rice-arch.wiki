@@ -36,9 +36,8 @@ themer
 
 # DEPENDENCIES
 
-```
-rofi xsel
-```
+`rofi`, `i3menu` - for gui menus
+`xsel` - copying variable for `--list varmenu`
 
 # EXAMPLES
 
