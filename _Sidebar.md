@@ -3,6 +3,7 @@
 **Scripts**
 - [banner](https://github.com/StillANixRookie/i3rice-arch/wiki/banner)
 - [bibtorefer](https://github.com/StillANixRookie/i3rice-arch/wiki/bibtorefer)
+- [bkman](https://github.com/StillANixRookie/i3rice-arch/wiki/bkman)
 - [chrap](https://github.com/StillANixRookie/i3rice-arch/wiki/chrap)
 - [clyp](https://github.com/StillANixRookie/i3rice-arch/wiki/clyp)
 - [cmkd](https://github.com/StillANixRookie/i3rice-arch/wiki/cmkd)
@@ -31,6 +32,7 @@
 - [rofind](https://github.com/StillANixRookie/i3rice-arch/wiki/rofind)
 - [snapper](https://github.com/StillANixRookie/i3rice-arch/wiki/snapper)
 - [snyp](https://github.com/StillANixRookie/i3rice-arch/wiki/snyp)
+- [tagger](https://github.com/StillANixRookie/i3rice-arch/wiki/tagger)
 - [themer](https://github.com/StillANixRookie/i3rice-arch/wiki/themer)
 - [wikiud](https://github.com/StillANixRookie/i3rice-arch/wiki/wikiud)
 - [wrdc](https://github.com/StillANixRookie/i3rice-arch/wiki/wrdc)
