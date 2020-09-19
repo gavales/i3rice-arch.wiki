@@ -23,7 +23,7 @@ goste
 # DEPENDENCIES
 
 ```
-i3menu edtr urxvt banner
+dmrap edtr urxvt banner
 ```
 
 # OPTIONS

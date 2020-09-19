@@ -12,6 +12,8 @@ __bkman__ - Bookmark manager
 
 ```
 bkman
+bkamn [--name|-n <name>] [--category|-c <directory>]
+      [--newlink|-u <url>]
 bkman --help|-h
 ```
 
